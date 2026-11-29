@@ -194,11 +194,11 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Out",
+          "injury_status": "IR",
           "name": "A.J. Brown",
           "player_id": "5859",
           "position": "WR",
-          "status": "Active",
+          "status": "Inactive",
           "team": "NE"
         },
         {
@@ -316,11 +316,11 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Out",
+          "injury_status": "IR",
           "name": "A.J. Brown",
           "player_id": "5859",
           "position": "WR",
-          "status": "Active",
+          "status": "Inactive",
           "team": "NE"
         },
         {
@@ -707,7 +707,7 @@
           "fantasy_positions": [
             "TE"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Darren Waller",
           "player_id": "2505",
           "position": "TE",
@@ -956,7 +956,7 @@
           "fantasy_positions": [
             "TE"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Darren Waller",
           "player_id": "2505",
           "position": "TE",
@@ -5395,7 +5395,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Tetairoa McMillan",
           "player_id": "12526",
           "position": "WR",
@@ -5734,7 +5734,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Tetairoa McMillan",
           "player_id": "12526",
           "position": "WR",
