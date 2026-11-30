@@ -2976,6 +2976,18 @@
         {
           "active": true,
           "fantasy_positions": [
+            "WR"
+          ],
+          "injury_status": "Questionable",
+          "name": "Denzel Boston",
+          "player_id": "13346",
+          "position": "WR",
+          "status": "Active",
+          "team": "CLE"
+        },
+        {
+          "active": true,
+          "fantasy_positions": [
             "TE"
           ],
           "injury_status": null,
@@ -2984,18 +2996,6 @@
           "position": "TE",
           "status": "Active",
           "team": "GB"
-        },
-        {
-          "active": true,
-          "fantasy_positions": [
-            "WR"
-          ],
-          "injury_status": null,
-          "name": "Tank Dell",
-          "player_id": "9502",
-          "position": "WR",
-          "status": "Active",
-          "team": "HOU"
         }
       ],
       "co_owners": [],
@@ -3105,13 +3105,13 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
-          "name": "Denzel Boston",
-          "player_id": "13346",
+          "injury_status": null,
+          "name": "Tank Dell",
+          "player_id": "9502",
           "position": "WR",
           "starter_slot": "WR",
           "status": "Active",
-          "team": "CLE"
+          "team": "HOU"
         },
         {
           "active": true,
@@ -4552,24 +4552,24 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": null,
-          "name": "Drake London",
-          "player_id": "8112",
-          "position": "WR",
-          "status": "Active",
-          "team": "ATL"
-        },
-        {
-          "active": true,
-          "fantasy_positions": [
-            "WR"
-          ],
           "injury_status": "Out",
           "name": "Christian Watson",
           "player_id": "8167",
           "position": "WR",
           "status": "Active",
           "team": "GB"
+        },
+        {
+          "active": true,
+          "fantasy_positions": [
+            "QB"
+          ],
+          "injury_status": "Out",
+          "name": "Brock Purdy",
+          "player_id": "8183",
+          "position": "QB",
+          "status": "Active",
+          "team": "SF"
         },
         {
           "active": true,
@@ -4703,15 +4703,15 @@
         {
           "active": true,
           "fantasy_positions": [
-            "QB"
+            "WR"
           ],
-          "injury_status": "Out",
-          "name": "Brock Purdy",
-          "player_id": "8183",
-          "position": "QB",
+          "injury_status": null,
+          "name": "Drake London",
+          "player_id": "8112",
+          "position": "WR",
           "starter_slot": "SUPER_FLEX",
           "status": "Active",
-          "team": "SF"
+          "team": "ATL"
         },
         {
           "active": true,
@@ -5076,6 +5076,18 @@
           "fantasy_positions": [
             "WR"
           ],
+          "injury_status": "Questionable",
+          "name": "Tee Higgins",
+          "player_id": "6801",
+          "position": "WR",
+          "status": "Active",
+          "team": "CIN"
+        },
+        {
+          "active": true,
+          "fantasy_positions": [
+            "WR"
+          ],
           "injury_status": "Out",
           "name": "Jordan Addison",
           "player_id": "9756",
@@ -5190,13 +5202,13 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
-          "name": "Tee Higgins",
-          "player_id": "6801",
+          "injury_status": null,
+          "name": "Jaxon Smith-Njigba",
+          "player_id": "9488",
           "position": "WR",
           "starter_slot": "WR",
           "status": "Active",
-          "team": "CIN"
+          "team": "SEA"
         },
         {
           "active": true,
@@ -5225,17 +5237,15 @@
           "team": "CHI"
         },
         {
-          "active": true,
-          "fantasy_positions": [
-            "WR"
-          ],
+          "active": null,
+          "fantasy_positions": null,
           "injury_status": null,
-          "name": "Jaxon Smith-Njigba",
-          "player_id": "9488",
-          "position": "WR",
+          "name": "EMPTY",
+          "player_id": "0",
+          "position": null,
           "starter_slot": "FLEX",
-          "status": "Active",
-          "team": "SEA"
+          "status": null,
+          "team": null
         },
         {
           "active": true,
