@@ -2044,15 +2044,15 @@
         {
           "active": true,
           "fantasy_positions": [
-            "TE"
+            "WR"
           ],
           "injury_status": null,
-          "name": "Tyler Warren",
-          "player_id": "12518",
-          "position": "TE",
+          "name": "KC Concepcion Jr.",
+          "player_id": "13298",
+          "position": "WR",
           "starter_slot": "SUPER_FLEX",
           "status": "Active",
-          "team": "IND"
+          "team": "CLE"
         },
         {
           "active": true,
@@ -2097,6 +2097,18 @@
         {
           "active": true,
           "fantasy_positions": [
+            "TE"
+          ],
+          "injury_status": null,
+          "name": "Tyler Warren",
+          "player_id": "12518",
+          "position": "TE",
+          "status": "Active",
+          "team": "IND"
+        },
+        {
+          "active": true,
+          "fantasy_positions": [
             "QB"
           ],
           "injury_status": "Out",
@@ -2105,18 +2117,6 @@
           "position": "QB",
           "status": "Active",
           "team": "PIT"
-        },
-        {
-          "active": true,
-          "fantasy_positions": [
-            "WR"
-          ],
-          "injury_status": null,
-          "name": "KC Concepcion Jr.",
-          "player_id": "13298",
-          "position": "WR",
-          "status": "Active",
-          "team": "CLE"
         },
         {
           "active": true,
@@ -4037,14 +4037,14 @@
         {
           "active": true,
           "fantasy_positions": [
-            "RB"
+            "QB"
           ],
           "injury_status": null,
-          "name": "Blake Corum",
-          "player_id": "11586",
-          "position": "RB",
+          "name": "Jacoby Brissett",
+          "player_id": "3257",
+          "position": "QB",
           "status": "Active",
-          "team": "LAR"
+          "team": "BAL"
         },
         {
           "active": true,
@@ -4139,12 +4139,12 @@
             "QB"
           ],
           "injury_status": null,
-          "name": "Jacoby Brissett",
-          "player_id": "3257",
+          "name": "Michael Penix Jr.",
+          "player_id": "11559",
           "position": "QB",
           "starter_slot": "QB",
           "status": "Active",
-          "team": "BAL"
+          "team": "ATL"
         },
         {
           "active": true,
@@ -4227,15 +4227,15 @@
         {
           "active": true,
           "fantasy_positions": [
-            "QB"
+            "RB"
           ],
           "injury_status": null,
-          "name": "Michael Penix Jr.",
-          "player_id": "11559",
-          "position": "QB",
+          "name": "Blake Corum",
+          "player_id": "11586",
+          "position": "RB",
           "starter_slot": "SUPER_FLEX",
           "status": "Active",
-          "team": "ATL"
+          "team": "LAR"
         },
         {
           "active": true,
