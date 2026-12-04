@@ -3025,18 +3025,6 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": null,
-          "name": "Emeka Egbuka",
-          "player_id": "12514",
-          "position": "WR",
-          "status": "Active",
-          "team": "TB"
-        },
-        {
-          "active": true,
-          "fantasy_positions": [
-            "WR"
-          ],
           "injury_status": "Questionable",
           "name": "Denzel Boston",
           "player_id": "13346",
@@ -3055,6 +3043,18 @@
           "position": "TE",
           "status": "Active",
           "team": "GB"
+        },
+        {
+          "active": true,
+          "fantasy_positions": [
+            "WR"
+          ],
+          "injury_status": null,
+          "name": "Tank Dell",
+          "player_id": "9502",
+          "position": "WR",
+          "status": "Active",
+          "team": "HOU"
         }
       ],
       "co_owners": [],
@@ -3165,12 +3165,12 @@
             "WR"
           ],
           "injury_status": null,
-          "name": "Tank Dell",
-          "player_id": "9502",
+          "name": "Emeka Egbuka",
+          "player_id": "12514",
           "position": "WR",
           "starter_slot": "WR",
           "status": "Active",
-          "team": "HOU"
+          "team": "TB"
         },
         {
           "active": true,
