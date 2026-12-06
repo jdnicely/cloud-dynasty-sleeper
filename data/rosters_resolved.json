@@ -671,7 +671,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "name": "Jadarian Price",
           "player_id": "13286",
           "position": "RB",
@@ -929,7 +929,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "name": "Jadarian Price",
           "player_id": "13286",
           "position": "RB",
@@ -1185,7 +1185,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Camden Brown",
           "player_id": "13726",
           "position": "WR",
@@ -1621,7 +1621,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Camden Brown",
           "player_id": "13726",
           "position": "WR",
@@ -2246,7 +2246,7 @@
           "fantasy_positions": [
             "TE"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Harold Fannin Jr.",
           "player_id": "12506",
           "position": "TE",
@@ -2616,7 +2616,7 @@
           "fantasy_positions": [
             "TE"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Harold Fannin Jr.",
           "player_id": "12506",
           "position": "TE",
@@ -2915,11 +2915,11 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "IR",
+          "injury_status": "Questionable",
           "name": "Romeo Doubs",
           "player_id": "8121",
           "position": "WR",
-          "status": "Inactive",
+          "status": "Active",
           "team": "NE"
         },
         {
@@ -3082,11 +3082,11 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "IR",
+          "injury_status": "Questionable",
           "name": "Romeo Doubs",
           "player_id": "8121",
           "position": "WR",
-          "status": "Inactive",
+          "status": "Active",
           "team": "NE"
         }
       ],
@@ -4406,11 +4406,11 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": "IR",
+          "injury_status": "Questionable",
           "name": "RJ Harvey",
           "player_id": "12489",
           "position": "RB",
-          "status": "Inactive",
+          "status": "Active",
           "team": "DEN"
         },
         {
@@ -4538,7 +4538,7 @@
           "fantasy_positions": [
             "QB"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Brock Purdy",
           "player_id": "8183",
           "position": "QB",
@@ -4600,11 +4600,11 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": "IR",
+          "injury_status": "Questionable",
           "name": "RJ Harvey",
           "player_id": "12489",
           "position": "RB",
-          "status": "Inactive",
+          "status": "Active",
           "team": "DEN"
         },
         {
@@ -4624,7 +4624,7 @@
           "fantasy_positions": [
             "QB"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Brock Purdy",
           "player_id": "8183",
           "position": "QB",
@@ -5489,11 +5489,11 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Out",
+          "injury_status": "IR",
           "name": "Chimere Dike",
           "player_id": "12540",
           "position": "WR",
-          "status": "Active",
+          "status": "Inactive",
           "team": "TEN"
         },
         {
@@ -5647,11 +5647,11 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Out",
+          "injury_status": "IR",
           "name": "Chimere Dike",
           "player_id": "12540",
           "position": "WR",
-          "status": "Active",
+          "status": "Inactive",
           "team": "TEN"
         },
         {
@@ -5973,11 +5973,11 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "IR",
+          "injury_status": "Questionable",
           "name": "Jalen McMillan",
           "player_id": "11618",
           "position": "WR",
-          "status": "Inactive",
+          "status": "Active",
           "team": "TB"
         },
         {
@@ -6446,11 +6446,11 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "IR",
+          "injury_status": "Questionable",
           "name": "Jalen McMillan",
           "player_id": "11618",
           "position": "WR",
-          "status": "Inactive",
+          "status": "Active",
           "team": "TB"
         },
         {
