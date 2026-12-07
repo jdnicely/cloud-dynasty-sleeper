@@ -1329,26 +1329,26 @@
         {
           "active": true,
           "fantasy_positions": [
-            "TE"
+            "WR"
           ],
           "injury_status": null,
-          "name": "Hunter Henry",
-          "player_id": "3214",
-          "position": "TE",
+          "name": "Jalen Coker",
+          "player_id": "11646",
+          "position": "WR",
           "status": "Active",
-          "team": "NE"
+          "team": "CAR"
         },
         {
           "active": true,
           "fantasy_positions": [
-            "RB"
+            "TE"
           ],
           "injury_status": null,
-          "name": "Alvin Kamara",
-          "player_id": "4035",
-          "position": "RB",
+          "name": "Evan Engram",
+          "player_id": "4066",
+          "position": "TE",
           "status": "Active",
-          "team": "NO"
+          "team": "DEN"
         },
         {
           "active": true,
@@ -1361,18 +1361,6 @@
           "position": "RB",
           "status": "Active",
           "team": "IND"
-        },
-        {
-          "active": true,
-          "fantasy_positions": [
-            "WR"
-          ],
-          "injury_status": "Questionable",
-          "name": "DeVonta Smith",
-          "player_id": "7525",
-          "position": "WR",
-          "status": "Active",
-          "team": "PHI"
         },
         {
           "active": true,
@@ -1463,15 +1451,17 @@
           "team": "MIN"
         },
         {
-          "active": null,
-          "fantasy_positions": null,
+          "active": true,
+          "fantasy_positions": [
+            "RB"
+          ],
           "injury_status": null,
-          "name": "EMPTY",
-          "player_id": "0",
-          "position": null,
+          "name": "Alvin Kamara",
+          "player_id": "4035",
+          "position": "RB",
           "starter_slot": "RB",
-          "status": null,
-          "team": null
+          "status": "Active",
+          "team": "NO"
         },
         {
           "active": true,
@@ -1518,25 +1508,25 @@
             "TE"
           ],
           "injury_status": null,
-          "name": "Evan Engram",
-          "player_id": "4066",
+          "name": "Hunter Henry",
+          "player_id": "3214",
           "position": "TE",
           "starter_slot": "TE",
           "status": "Active",
-          "team": "DEN"
+          "team": "NE"
         },
         {
           "active": true,
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": null,
-          "name": "Jalen Coker",
-          "player_id": "11646",
+          "injury_status": "Questionable",
+          "name": "DeVonta Smith",
+          "player_id": "7525",
           "position": "WR",
           "starter_slot": "FLEX",
           "status": "Active",
-          "team": "CAR"
+          "team": "PHI"
         },
         {
           "active": true,
@@ -4097,6 +4087,18 @@
         {
           "active": true,
           "fantasy_positions": [
+            "WR"
+          ],
+          "injury_status": null,
+          "name": "Ladd McConkey",
+          "player_id": "11635",
+          "position": "WR",
+          "status": "Active",
+          "team": "LAC"
+        },
+        {
+          "active": true,
+          "fantasy_positions": [
             "QB"
           ],
           "injury_status": null,
@@ -4129,18 +4131,6 @@
           "position": "WR",
           "status": "Active",
           "team": "KC"
-        },
-        {
-          "active": true,
-          "fantasy_positions": [
-            "RB"
-          ],
-          "injury_status": null,
-          "name": "Zach Charbonnet",
-          "player_id": "9753",
-          "position": "RB",
-          "status": "Active",
-          "team": "SEA"
         }
       ],
       "co_owners": [],
@@ -4238,12 +4228,12 @@
             "WR"
           ],
           "injury_status": null,
-          "name": "Ladd McConkey",
-          "player_id": "11635",
+          "name": "George Pickens",
+          "player_id": "8137",
           "position": "WR",
           "starter_slot": "WR",
           "status": "Active",
-          "team": "LAC"
+          "team": "DAL"
         },
         {
           "active": true,
@@ -4274,15 +4264,15 @@
         {
           "active": true,
           "fantasy_positions": [
-            "WR"
+            "RB"
           ],
           "injury_status": null,
-          "name": "George Pickens",
-          "player_id": "8137",
-          "position": "WR",
+          "name": "Zach Charbonnet",
+          "player_id": "9753",
+          "position": "RB",
           "starter_slot": "FLEX",
           "status": "Active",
-          "team": "DAL"
+          "team": "SEA"
         },
         {
           "active": true,
@@ -5100,24 +5090,12 @@
           "fantasy_positions": [
             "TE"
           ],
-          "injury_status": null,
-          "name": "Dalton Kincaid",
-          "player_id": "10236",
+          "injury_status": "Out",
+          "name": "Colston Loveland",
+          "player_id": "12517",
           "position": "TE",
           "status": "Active",
-          "team": "BUF"
-        },
-        {
-          "active": true,
-          "fantasy_positions": [
-            "RB"
-          ],
-          "injury_status": null,
-          "name": "Saquon Barkley",
-          "player_id": "4866",
-          "position": "RB",
-          "status": "Active",
-          "team": "PHI"
+          "team": "CHI"
         },
         {
           "active": true,
@@ -5161,11 +5139,11 @@
             "DEF"
           ],
           "injury_status": null,
-          "name": "Pittsburgh Steelers",
-          "player_id": "PIT",
+          "name": "Jacksonville Jaguars",
+          "player_id": "JAX",
           "position": "DEF",
           "status": null,
-          "team": "PIT"
+          "team": "JAX"
         }
       ],
       "co_owners": [],
@@ -5288,24 +5266,26 @@
           "fantasy_positions": [
             "TE"
           ],
-          "injury_status": "Out",
-          "name": "Colston Loveland",
-          "player_id": "12517",
+          "injury_status": null,
+          "name": "Dalton Kincaid",
+          "player_id": "10236",
           "position": "TE",
           "starter_slot": "TE",
           "status": "Active",
-          "team": "CHI"
+          "team": "BUF"
         },
         {
-          "active": null,
-          "fantasy_positions": null,
+          "active": true,
+          "fantasy_positions": [
+            "RB"
+          ],
           "injury_status": null,
-          "name": "EMPTY",
-          "player_id": "0",
-          "position": null,
+          "name": "Saquon Barkley",
+          "player_id": "4866",
+          "position": "RB",
           "starter_slot": "FLEX",
-          "status": null,
-          "team": null
+          "status": "Active",
+          "team": "PHI"
         },
         {
           "active": true,
@@ -5339,12 +5319,12 @@
             "DEF"
           ],
           "injury_status": null,
-          "name": "Jacksonville Jaguars",
-          "player_id": "JAX",
+          "name": "Pittsburgh Steelers",
+          "player_id": "PIT",
           "position": "DEF",
           "starter_slot": "DEF",
           "status": null,
-          "team": "JAX"
+          "team": "PIT"
         }
       ],
       "taxi": [
@@ -5645,6 +5625,18 @@
         {
           "active": true,
           "fantasy_positions": [
+            "RB"
+          ],
+          "injury_status": "Out",
+          "name": "Bhayshul Tuten",
+          "player_id": "12490",
+          "position": "RB",
+          "status": "Active",
+          "team": "JAX"
+        },
+        {
+          "active": true,
+          "fantasy_positions": [
             "WR"
           ],
           "injury_status": "IR",
@@ -5653,18 +5645,6 @@
           "position": "WR",
           "status": "Inactive",
           "team": "TEN"
-        },
-        {
-          "active": true,
-          "fantasy_positions": [
-            "RB"
-          ],
-          "injury_status": "Questionable",
-          "name": "Josh Jacobs",
-          "player_id": "5850",
-          "position": "RB",
-          "status": "Active",
-          "team": "GB"
         },
         {
           "active": true,
@@ -5831,13 +5811,13 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": "Out",
-          "name": "Bhayshul Tuten",
-          "player_id": "12490",
+          "injury_status": "Questionable",
+          "name": "Josh Jacobs",
+          "player_id": "5850",
           "position": "RB",
           "starter_slot": "FLEX",
           "status": "Active",
-          "team": "JAX"
+          "team": "GB"
         },
         {
           "active": true,
