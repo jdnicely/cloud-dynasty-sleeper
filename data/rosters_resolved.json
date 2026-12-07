@@ -74,7 +74,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Tre' Harris",
           "player_id": "12509",
           "position": "WR",
@@ -122,7 +122,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Carnell Tate",
           "player_id": "13279",
           "position": "WR",
@@ -455,7 +455,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Carnell Tate",
           "player_id": "13279",
           "position": "WR",
@@ -571,7 +571,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Tre' Harris",
           "player_id": "12509",
           "position": "WR",
@@ -647,7 +647,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Quinshon Judkins",
           "player_id": "12512",
           "position": "RB",
@@ -767,7 +767,7 @@
           "fantasy_positions": [
             "QB"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Joe Burrow",
           "player_id": "6770",
           "position": "QB",
@@ -916,7 +916,7 @@
           "fantasy_positions": [
             "QB"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Joe Burrow",
           "player_id": "6770",
           "position": "QB",
@@ -942,7 +942,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Quinshon Judkins",
           "player_id": "12512",
           "position": "RB",
@@ -1197,7 +1197,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Mike Evans",
           "player_id": "2216",
           "position": "WR",
@@ -1269,7 +1269,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "DeVonta Smith",
           "player_id": "7525",
           "position": "WR",
@@ -1481,7 +1481,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Mike Evans",
           "player_id": "2216",
           "position": "WR",
@@ -1520,7 +1520,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "DeVonta Smith",
           "player_id": "7525",
           "position": "WR",
@@ -1675,7 +1675,7 @@
           "fantasy_positions": [
             "QB"
           ],
-          "injury_status": null,
+          "injury_status": "Out",
           "name": "Drew Allar",
           "player_id": "13289",
           "position": "QB",
@@ -1711,7 +1711,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Zachariah Branch",
           "player_id": "13320",
           "position": "WR",
@@ -1771,7 +1771,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": null,
+          "injury_status": "Out",
           "name": "Rico Dowdle",
           "player_id": "7021",
           "position": "RB",
@@ -1819,7 +1819,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Jahmyr Gibbs",
           "player_id": "9221",
           "position": "RB",
@@ -1905,7 +1905,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": null,
+          "injury_status": "Out",
           "name": "Rico Dowdle",
           "player_id": "7021",
           "position": "RB",
@@ -1993,7 +1993,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Jahmyr Gibbs",
           "player_id": "9221",
           "position": "RB",
@@ -2136,7 +2136,7 @@
           "fantasy_positions": [
             "QB"
           ],
-          "injury_status": null,
+          "injury_status": "Out",
           "name": "Drew Allar",
           "player_id": "13289",
           "position": "QB",
@@ -2160,7 +2160,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Zachariah Branch",
           "player_id": "13320",
           "position": "WR",
@@ -2737,7 +2737,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Marvin Harrison Jr.",
           "player_id": "11628",
           "position": "WR",
@@ -2845,7 +2845,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Denzel Boston",
           "player_id": "13346",
           "position": "WR",
@@ -2905,7 +2905,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Romeo Doubs",
           "player_id": "8121",
           "position": "WR",
@@ -3015,7 +3015,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Denzel Boston",
           "player_id": "13346",
           "position": "WR",
@@ -3072,7 +3072,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Romeo Doubs",
           "player_id": "8121",
           "position": "WR",
@@ -3234,7 +3234,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Marvin Harrison Jr.",
           "player_id": "11628",
           "position": "WR",
@@ -3358,7 +3358,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": null,
+          "injury_status": "Out",
           "name": "Robert Henry Jr.",
           "player_id": "13418",
           "position": "RB",
@@ -3394,7 +3394,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Keenan Allen",
           "player_id": "1479",
           "position": "WR",
@@ -3552,7 +3552,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Keenan Allen",
           "player_id": "1479",
           "position": "WR",
@@ -3795,7 +3795,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": null,
+          "injury_status": "Out",
           "name": "Robert Henry Jr.",
           "player_id": "13418",
           "position": "RB",
@@ -3823,7 +3823,7 @@
           "fantasy_positions": [
             "QB"
           ],
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "name": "Michael Penix Jr.",
           "player_id": "11559",
           "position": "QB",
@@ -3871,7 +3871,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Malik Nabers",
           "player_id": "11632",
           "position": "WR",
@@ -4188,7 +4188,7 @@
           "fantasy_positions": [
             "QB"
           ],
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "name": "Michael Penix Jr.",
           "player_id": "11559",
           "position": "QB",
@@ -4240,7 +4240,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Malik Nabers",
           "player_id": "11632",
           "position": "WR",
@@ -4372,7 +4372,7 @@
           "fantasy_positions": [
             "QB"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Caleb Williams",
           "player_id": "11560",
           "position": "QB",
@@ -4396,7 +4396,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "RJ Harvey",
           "player_id": "12489",
           "position": "RB",
@@ -4456,7 +4456,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Drake London",
           "player_id": "8112",
           "position": "WR",
@@ -4516,7 +4516,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Christian Watson",
           "player_id": "8167",
           "position": "WR",
@@ -4590,7 +4590,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "RJ Harvey",
           "player_id": "12489",
           "position": "RB",
@@ -4602,7 +4602,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Christian Watson",
           "player_id": "8167",
           "position": "WR",
@@ -4664,7 +4664,7 @@
           "fantasy_positions": [
             "QB"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Caleb Williams",
           "player_id": "11560",
           "position": "QB",
@@ -4755,7 +4755,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Drake London",
           "player_id": "8112",
           "position": "WR",
@@ -4884,7 +4884,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Ollie Gordon II",
           "player_id": "12495",
           "position": "RB",
@@ -5004,7 +5004,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "name": "Tee Higgins",
           "player_id": "6801",
           "position": "WR",
@@ -5052,7 +5052,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Jordan Addison",
           "player_id": "9756",
           "position": "WR",
@@ -5114,7 +5114,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "name": "Tee Higgins",
           "player_id": "6801",
           "position": "WR",
@@ -5126,7 +5126,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Jordan Addison",
           "player_id": "9756",
           "position": "WR",
@@ -5214,7 +5214,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Ollie Gordon II",
           "player_id": "12495",
           "position": "RB",
@@ -5529,7 +5529,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Josh Jacobs",
           "player_id": "5850",
           "position": "RB",
@@ -5565,7 +5565,7 @@
           "fantasy_positions": [
             "QB"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Justin Herbert",
           "player_id": "6797",
           "position": "QB",
@@ -5589,7 +5589,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Jameson Williams",
           "player_id": "8148",
           "position": "WR",
@@ -5785,7 +5785,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Jameson Williams",
           "player_id": "8148",
           "position": "WR",
@@ -5811,7 +5811,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Josh Jacobs",
           "player_id": "5850",
           "position": "RB",
@@ -5824,7 +5824,7 @@
           "fantasy_positions": [
             "QB"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Justin Herbert",
           "player_id": "6797",
           "position": "QB",
@@ -5929,7 +5929,7 @@
           "fantasy_positions": [
             "QB"
           ],
-          "injury_status": null,
+          "injury_status": "Out",
           "name": "Jayden Daniels",
           "player_id": "11566",
           "position": "QB",
@@ -5953,7 +5953,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Jalen McMillan",
           "player_id": "11618",
           "position": "WR",
@@ -6361,7 +6361,7 @@
           "fantasy_positions": [
             "QB"
           ],
-          "injury_status": null,
+          "injury_status": "Out",
           "name": "Jayden Daniels",
           "player_id": "11566",
           "position": "QB",
@@ -6426,7 +6426,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Jalen McMillan",
           "player_id": "11618",
           "position": "WR",
