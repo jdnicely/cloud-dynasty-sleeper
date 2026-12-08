@@ -242,7 +242,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Kyren Williams",
           "player_id": "8150",
           "position": "RB",
@@ -384,18 +384,18 @@
       "roster_id": 1,
       "settings": {
         "division": 1,
-        "fpts": 1329,
-        "fpts_against": 1337,
-        "fpts_against_decimal": 98,
-        "fpts_decimal": 52,
+        "fpts": 1452,
+        "fpts_against": 1417,
+        "fpts_against_decimal": 54,
+        "fpts_decimal": 82,
         "losses": 6,
-        "ppts": 1543,
-        "ppts_decimal": 12,
+        "ppts": 1685,
+        "ppts_decimal": 72,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 88,
         "waiver_position": 5,
-        "wins": 6
+        "wins": 7
       },
       "starters": [
         {
@@ -416,7 +416,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Kyren Williams",
           "player_id": "8150",
           "position": "RB",
@@ -784,7 +784,7 @@
           "player_id": "6806",
           "position": "RB",
           "status": "Active",
-          "team": null
+          "team": "JAX"
         },
         {
           "active": true,
@@ -858,7 +858,7 @@
           "player_id": "6806",
           "position": "RB",
           "status": "Active",
-          "team": null
+          "team": "JAX"
         },
         {
           "active": true,
@@ -897,18 +897,18 @@
       "roster_id": 2,
       "settings": {
         "division": 2,
-        "fpts": 1198,
-        "fpts_against": 1460,
-        "fpts_against_decimal": 64,
-        "fpts_decimal": 74,
+        "fpts": 1297,
+        "fpts_against": 1539,
+        "fpts_against_decimal": 8,
+        "fpts_decimal": 68,
         "losses": 8,
-        "ppts": 1413,
-        "ppts_decimal": 46,
+        "ppts": 1522,
+        "ppts_decimal": 90,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 27,
         "waiver_position": 1,
-        "wins": 4
+        "wins": 5
       },
       "starters": [
         {
@@ -1423,13 +1423,13 @@
       "roster_id": 3,
       "settings": {
         "division": 3,
-        "fpts": 1409,
-        "fpts_against": 1503,
-        "fpts_against_decimal": 98,
-        "fpts_decimal": 10,
-        "losses": 8,
-        "ppts": 1660,
-        "ppts_decimal": 60,
+        "fpts": 1496,
+        "fpts_against": 1635,
+        "fpts_against_decimal": 32,
+        "fpts_decimal": 8,
+        "losses": 9,
+        "ppts": 1747,
+        "ppts_decimal": 58,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 20,
@@ -1961,18 +1961,18 @@
       "roster_id": 4,
       "settings": {
         "division": 1,
-        "fpts": 1683,
-        "fpts_against": 1567,
-        "fpts_against_decimal": 22,
-        "fpts_decimal": 50,
+        "fpts": 1808,
+        "fpts_against": 1687,
+        "fpts_against_decimal": 52,
+        "fpts_decimal": 72,
         "losses": 5,
-        "ppts": 1787,
-        "ppts_decimal": 14,
+        "ppts": 1912,
+        "ppts_decimal": 36,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 16,
         "waiver_position": 7,
-        "wins": 7
+        "wins": 8
       },
       "starters": [
         {
@@ -2404,7 +2404,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "DeMario Douglas",
           "player_id": "9501",
           "position": "WR",
@@ -2522,18 +2522,18 @@
       "roster_id": 5,
       "settings": {
         "division": 2,
-        "fpts": 1353,
-        "fpts_against": 1311,
-        "fpts_against_decimal": 96,
-        "fpts_decimal": 34,
+        "fpts": 1476,
+        "fpts_against": 1403,
+        "fpts_against_decimal": 76,
+        "fpts_decimal": 98,
         "losses": 5,
-        "ppts": 1610,
-        "ppts_decimal": 52,
+        "ppts": 1734,
+        "ppts_decimal": 16,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 0,
         "waiver_position": 4,
-        "wins": 7
+        "wins": 8
       },
       "starters": [
         {
@@ -2580,7 +2580,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "DeMario Douglas",
           "player_id": "9501",
           "position": "WR",
@@ -3083,18 +3083,18 @@
       "roster_id": 6,
       "settings": {
         "division": 3,
-        "fpts": 1283,
-        "fpts_against": 1412,
-        "fpts_against_decimal": 40,
-        "fpts_decimal": 16,
+        "fpts": 1414,
+        "fpts_against": 1499,
+        "fpts_against_decimal": 38,
+        "fpts_decimal": 50,
         "losses": 8,
-        "ppts": 1562,
-        "ppts_decimal": 6,
+        "ppts": 1723,
+        "ppts_decimal": 84,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 20,
         "waiver_position": 9,
-        "wins": 4
+        "wins": 5
       },
       "starters": [
         {
@@ -3608,13 +3608,13 @@
       "roster_id": 7,
       "settings": {
         "division": 1,
-        "fpts": 1410,
-        "fpts_against": 1332,
-        "fpts_against_decimal": 70,
-        "fpts_decimal": 46,
-        "losses": 4,
-        "ppts": 1554,
-        "ppts_decimal": 84,
+        "fpts": 1490,
+        "fpts_against": 1456,
+        "fpts_against_decimal": 0,
+        "fpts_decimal": 2,
+        "losses": 5,
+        "ppts": 1673,
+        "ppts_decimal": 90,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 25,
@@ -4169,13 +4169,13 @@
       "roster_id": 8,
       "settings": {
         "division": 2,
-        "fpts": 1504,
-        "fpts_against": 1574,
-        "fpts_against_decimal": 76,
-        "fpts_decimal": 90,
-        "losses": 6,
-        "ppts": 1722,
-        "ppts_decimal": 76,
+        "fpts": 1596,
+        "fpts_against": 1698,
+        "fpts_against_decimal": 40,
+        "fpts_decimal": 70,
+        "losses": 7,
+        "ppts": 1833,
+        "ppts_decimal": 86,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 100,
@@ -4645,18 +4645,18 @@
       "roster_id": 9,
       "settings": {
         "division": 3,
-        "fpts": 1373,
-        "fpts_against": 1362,
-        "fpts_against_decimal": 40,
-        "fpts_decimal": 44,
+        "fpts": 1488,
+        "fpts_against": 1444,
+        "fpts_against_decimal": 96,
+        "fpts_decimal": 99,
         "losses": 7,
-        "ppts": 1481,
-        "ppts_decimal": 94,
+        "ppts": 1656,
+        "ppts_decimal": 62,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 0,
         "waiver_position": 6,
-        "wins": 5
+        "wins": 6
       },
       "starters": [
         {
@@ -5052,7 +5052,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Jordan Addison",
           "player_id": "9756",
           "position": "WR",
@@ -5126,7 +5126,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Jordan Addison",
           "player_id": "9756",
           "position": "WR",
@@ -5182,13 +5182,13 @@
       "roster_id": 10,
       "settings": {
         "division": 1,
-        "fpts": 1641,
-        "fpts_against": 1370,
-        "fpts_against_decimal": 56,
-        "fpts_decimal": 54,
-        "losses": 2,
-        "ppts": 1805,
-        "ppts_decimal": 92,
+        "fpts": 1761,
+        "fpts_against": 1495,
+        "fpts_against_decimal": 78,
+        "fpts_decimal": 84,
+        "losses": 3,
+        "ppts": 1940,
+        "ppts_decimal": 6,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 160,
@@ -5714,13 +5714,13 @@
       "roster_id": 11,
       "settings": {
         "division": 2,
-        "fpts": 1315,
-        "fpts_against": 1397,
-        "fpts_against_decimal": 20,
-        "fpts_decimal": 94,
-        "losses": 9,
-        "ppts": 1478,
-        "ppts_decimal": 56,
+        "fpts": 1394,
+        "fpts_against": 1496,
+        "fpts_against_decimal": 14,
+        "fpts_decimal": 38,
+        "losses": 10,
+        "ppts": 1567,
+        "ppts_decimal": 30,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 19,
@@ -6251,13 +6251,13 @@
       "roster_id": 12,
       "settings": {
         "division": 3,
-        "fpts": 1435,
-        "fpts_against": 1306,
-        "fpts_against_decimal": 88,
-        "fpts_decimal": 4,
-        "losses": 4,
-        "ppts": 1629,
-        "ppts_decimal": 90,
+        "fpts": 1517,
+        "fpts_against": 1422,
+        "fpts_against_decimal": 44,
+        "fpts_decimal": 60,
+        "losses": 5,
+        "ppts": 1740,
+        "ppts_decimal": 38,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 165,
