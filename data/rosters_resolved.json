@@ -815,26 +815,14 @@
         {
           "active": true,
           "fantasy_positions": [
-            "WR"
-          ],
-          "injury_status": null,
-          "name": "Tre Tucker",
-          "player_id": "10213",
-          "position": "WR",
-          "status": "Active",
-          "team": "LV"
-        },
-        {
-          "active": true,
-          "fantasy_positions": [
             "RB"
           ],
-          "injury_status": null,
-          "name": "Derrick Henry",
-          "player_id": "3198",
+          "injury_status": "Out",
+          "name": "Jadarian Price",
+          "player_id": "13286",
           "position": "RB",
           "status": "Active",
-          "team": "BAL"
+          "team": "SEA"
         },
         {
           "active": true,
@@ -847,6 +835,18 @@
           "position": "WR",
           "status": "Active",
           "team": null
+        },
+        {
+          "active": true,
+          "fantasy_positions": [
+            "WR"
+          ],
+          "injury_status": null,
+          "name": "Jakobi Meyers",
+          "player_id": "5947",
+          "position": "WR",
+          "status": "Active",
+          "team": "JAX"
         },
         {
           "active": true,
@@ -929,13 +929,13 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": "Out",
-          "name": "Jadarian Price",
-          "player_id": "13286",
+          "injury_status": null,
+          "name": "Derrick Henry",
+          "player_id": "3198",
           "position": "RB",
           "starter_slot": "RB",
           "status": "Active",
-          "team": "SEA"
+          "team": "BAL"
         },
         {
           "active": true,
@@ -969,12 +969,12 @@
             "WR"
           ],
           "injury_status": null,
-          "name": "Jakobi Meyers",
-          "player_id": "5947",
+          "name": "Tre Tucker",
+          "player_id": "10213",
           "position": "WR",
           "starter_slot": "WR",
           "status": "Active",
-          "team": "JAX"
+          "team": "LV"
         },
         {
           "active": true,
@@ -4075,6 +4075,18 @@
         {
           "active": true,
           "fantasy_positions": [
+            "QB"
+          ],
+          "injury_status": "Out",
+          "name": "Michael Penix Jr.",
+          "player_id": "11559",
+          "position": "QB",
+          "status": "Active",
+          "team": "ATL"
+        },
+        {
+          "active": true,
+          "fantasy_positions": [
             "RB"
           ],
           "injury_status": null,
@@ -4087,38 +4099,38 @@
         {
           "active": true,
           "fantasy_positions": [
+            "RB"
+          ],
+          "injury_status": null,
+          "name": "Blake Corum",
+          "player_id": "11586",
+          "position": "RB",
+          "status": "Active",
+          "team": "LAR"
+        },
+        {
+          "active": true,
+          "fantasy_positions": [
+            "TE"
+          ],
+          "injury_status": null,
+          "name": "Trey McBride",
+          "player_id": "8130",
+          "position": "TE",
+          "status": "Active",
+          "team": "ARI"
+        },
+        {
+          "active": true,
+          "fantasy_positions": [
             "WR"
           ],
           "injury_status": null,
-          "name": "Ladd McConkey",
-          "player_id": "11635",
+          "name": "George Pickens",
+          "player_id": "8137",
           "position": "WR",
           "status": "Active",
-          "team": "LAC"
-        },
-        {
-          "active": true,
-          "fantasy_positions": [
-            "QB"
-          ],
-          "injury_status": null,
-          "name": "Jacoby Brissett",
-          "player_id": "3257",
-          "position": "QB",
-          "status": "Active",
-          "team": "BAL"
-        },
-        {
-          "active": true,
-          "fantasy_positions": [
-            "QB"
-          ],
-          "injury_status": null,
-          "name": "Anthony Richardson Sr.",
-          "player_id": "9229",
-          "position": "QB",
-          "status": "Active",
-          "team": "IND"
+          "team": "DAL"
         },
         {
           "active": true,
@@ -4188,13 +4200,13 @@
           "fantasy_positions": [
             "QB"
           ],
-          "injury_status": "Out",
-          "name": "Michael Penix Jr.",
-          "player_id": "11559",
+          "injury_status": null,
+          "name": "Jacoby Brissett",
+          "player_id": "3257",
           "position": "QB",
           "starter_slot": "QB",
           "status": "Active",
-          "team": "ATL"
+          "team": "BAL"
         },
         {
           "active": true,
@@ -4228,12 +4240,12 @@
             "WR"
           ],
           "injury_status": null,
-          "name": "George Pickens",
-          "player_id": "8137",
+          "name": "Ladd McConkey",
+          "player_id": "11635",
           "position": "WR",
           "starter_slot": "WR",
           "status": "Active",
-          "team": "DAL"
+          "team": "LAC"
         },
         {
           "active": true,
@@ -4249,17 +4261,15 @@
           "team": "NYG"
         },
         {
-          "active": true,
-          "fantasy_positions": [
-            "TE"
-          ],
+          "active": null,
+          "fantasy_positions": null,
           "injury_status": null,
-          "name": "Trey McBride",
-          "player_id": "8130",
-          "position": "TE",
+          "name": "EMPTY",
+          "player_id": "0",
+          "position": null,
           "starter_slot": "TE",
-          "status": "Active",
-          "team": "ARI"
+          "status": null,
+          "team": null
         },
         {
           "active": true,
@@ -4277,15 +4287,15 @@
         {
           "active": true,
           "fantasy_positions": [
-            "RB"
+            "QB"
           ],
           "injury_status": null,
-          "name": "Blake Corum",
-          "player_id": "11586",
-          "position": "RB",
+          "name": "Anthony Richardson Sr.",
+          "player_id": "9229",
+          "position": "QB",
           "starter_slot": "SUPER_FLEX",
           "status": "Active",
-          "team": "LAR"
+          "team": "IND"
         },
         {
           "active": true,
@@ -5103,23 +5113,23 @@
             "QB"
           ],
           "injury_status": null,
-          "name": "Baker Mayfield",
-          "player_id": "4892",
+          "name": "Dak Prescott",
+          "player_id": "3294",
           "position": "QB",
           "status": "Active",
-          "team": "TB"
+          "team": "DAL"
         },
         {
           "active": true,
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Out",
-          "name": "Tee Higgins",
-          "player_id": "6801",
+          "injury_status": null,
+          "name": "CeeDee Lamb",
+          "player_id": "6786",
           "position": "WR",
           "status": "Active",
-          "team": "CIN"
+          "team": "DAL"
         },
         {
           "active": true,
@@ -5139,11 +5149,11 @@
             "DEF"
           ],
           "injury_status": null,
-          "name": "Jacksonville Jaguars",
-          "player_id": "JAX",
+          "name": "Pittsburgh Steelers",
+          "player_id": "PIT",
           "position": "DEF",
           "status": null,
-          "team": "JAX"
+          "team": "PIT"
         }
       ],
       "co_owners": [],
@@ -5253,13 +5263,13 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": null,
-          "name": "CeeDee Lamb",
-          "player_id": "6786",
+          "injury_status": "Out",
+          "name": "Tee Higgins",
+          "player_id": "6801",
           "position": "WR",
           "starter_slot": "WR",
           "status": "Active",
-          "team": "DAL"
+          "team": "CIN"
         },
         {
           "active": true,
@@ -5293,12 +5303,12 @@
             "QB"
           ],
           "injury_status": null,
-          "name": "Dak Prescott",
-          "player_id": "3294",
+          "name": "Baker Mayfield",
+          "player_id": "4892",
           "position": "QB",
           "starter_slot": "SUPER_FLEX",
           "status": "Active",
-          "team": "DAL"
+          "team": "TB"
         },
         {
           "active": true,
@@ -5319,12 +5329,12 @@
             "DEF"
           ],
           "injury_status": null,
-          "name": "Pittsburgh Steelers",
-          "player_id": "PIT",
+          "name": "Jacksonville Jaguars",
+          "player_id": "JAX",
           "position": "DEF",
           "starter_slot": "DEF",
           "status": null,
-          "team": "PIT"
+          "team": "JAX"
         }
       ],
       "taxi": [
