@@ -3548,6 +3548,18 @@
         {
           "active": true,
           "fantasy_positions": [
+            "WR"
+          ],
+          "injury_status": null,
+          "name": "Konata Mumpfield",
+          "player_id": "12718",
+          "position": "WR",
+          "status": "Active",
+          "team": "LAR"
+        },
+        {
+          "active": true,
+          "fantasy_positions": [
             "QB"
           ],
           "injury_status": null,
@@ -3560,24 +3572,12 @@
         {
           "active": true,
           "fantasy_positions": [
-            "WR"
+            "TE"
           ],
           "injury_status": null,
-          "name": "Keenan Allen",
-          "player_id": "1479",
-          "position": "WR",
-          "status": "Active",
-          "team": "SF"
-        },
-        {
-          "active": true,
-          "fantasy_positions": [
-            "RB"
-          ],
-          "injury_status": null,
-          "name": "Aaron Jones Sr.",
-          "player_id": "4199",
-          "position": "RB",
+          "name": "T.J. Hockenson",
+          "player_id": "5844",
+          "position": "TE",
           "status": "Active",
           "team": "MIN"
         },
@@ -3690,12 +3690,12 @@
             "WR"
           ],
           "injury_status": null,
-          "name": "Konata Mumpfield",
-          "player_id": "12718",
+          "name": "Chris Olave",
+          "player_id": "8144",
           "position": "WR",
           "starter_slot": "WR",
           "status": "Active",
-          "team": "LAR"
+          "team": "NO"
         },
         {
           "active": true,
@@ -3713,28 +3713,28 @@
         {
           "active": true,
           "fantasy_positions": [
-            "WR"
+            "RB"
           ],
           "injury_status": null,
-          "name": "Chris Olave",
-          "player_id": "8144",
-          "position": "WR",
+          "name": "Aaron Jones Sr.",
+          "player_id": "4199",
+          "position": "RB",
           "starter_slot": "FLEX",
           "status": "Active",
-          "team": "NO"
+          "team": "MIN"
         },
         {
           "active": true,
           "fantasy_positions": [
-            "TE"
+            "WR"
           ],
           "injury_status": null,
-          "name": "T.J. Hockenson",
-          "player_id": "5844",
-          "position": "TE",
+          "name": "Keenan Allen",
+          "player_id": "1479",
+          "position": "WR",
           "starter_slot": "SUPER_FLEX",
           "status": "Active",
-          "team": "MIN"
+          "team": "SF"
         },
         {
           "active": true,
