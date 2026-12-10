@@ -74,7 +74,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Tre' Harris",
           "player_id": "12509",
           "position": "WR",
@@ -110,7 +110,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Omar Cooper Jr.",
           "player_id": "13276",
           "position": "WR",
@@ -218,7 +218,7 @@
           "fantasy_positions": [
             "TE"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Kyle Pitts Sr.",
           "player_id": "7553",
           "position": "TE",
@@ -279,11 +279,11 @@
             "DEF"
           ],
           "injury_status": null,
-          "name": "Cincinnati Bengals",
-          "player_id": "CIN",
+          "name": "Chicago Bears",
+          "player_id": "CHI",
           "position": "DEF",
           "status": null,
-          "team": "CIN"
+          "team": "CHI"
         }
       ],
       "bench": [
@@ -317,18 +317,6 @@
             "WR"
           ],
           "injury_status": null,
-          "name": "Harrison Wallace III",
-          "player_id": "13670",
-          "position": "WR",
-          "status": "Active",
-          "team": "ARI"
-        },
-        {
-          "active": true,
-          "fantasy_positions": [
-            "WR"
-          ],
-          "injury_status": null,
           "name": "DK Metcalf",
           "player_id": "5846",
           "position": "WR",
@@ -346,6 +334,30 @@
           "position": "WR",
           "status": "Inactive",
           "team": "NE"
+        },
+        {
+          "active": true,
+          "fantasy_positions": [
+            "RB"
+          ],
+          "injury_status": "Questionable",
+          "name": "Kyren Williams",
+          "player_id": "8150",
+          "position": "RB",
+          "status": "Active",
+          "team": "LAR"
+        },
+        {
+          "active": true,
+          "fantasy_positions": [
+            "DEF"
+          ],
+          "injury_status": null,
+          "name": "Chicago Bears",
+          "player_id": "CHI",
+          "position": "DEF",
+          "status": null,
+          "team": "CHI"
         }
       ],
       "co_owners": [],
@@ -393,8 +405,8 @@
         "ppts_decimal": 72,
         "ties": 0,
         "total_moves": 0,
-        "waiver_budget_used": 88,
-        "waiver_position": 5,
+        "waiver_budget_used": 93,
+        "waiver_position": 12,
         "wins": 7
       },
       "starters": [
@@ -416,13 +428,13 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": "Questionable",
-          "name": "Kyren Williams",
-          "player_id": "8150",
+          "injury_status": null,
+          "name": "Travis Etienne Jr.",
+          "player_id": "7543",
           "position": "RB",
           "starter_slot": "RB",
           "status": "Active",
-          "team": "LAR"
+          "team": "NO"
         },
         {
           "active": true,
@@ -468,7 +480,7 @@
           "fantasy_positions": [
             "TE"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Kyle Pitts Sr.",
           "player_id": "7553",
           "position": "TE",
@@ -479,15 +491,15 @@
         {
           "active": true,
           "fantasy_positions": [
-            "RB"
+            "WR"
           ],
           "injury_status": null,
-          "name": "Travis Etienne Jr.",
-          "player_id": "7543",
-          "position": "RB",
+          "name": "Omar Cooper Jr.",
+          "player_id": "13276",
+          "position": "WR",
           "starter_slot": "FLEX",
           "status": "Active",
-          "team": "NO"
+          "team": "NYJ"
         },
         {
           "active": true,
@@ -516,17 +528,15 @@
           "team": "HOU"
         },
         {
-          "active": true,
-          "fantasy_positions": [
-            "DEF"
-          ],
+          "active": null,
+          "fantasy_positions": null,
           "injury_status": null,
-          "name": "Cincinnati Bengals",
-          "player_id": "CIN",
-          "position": "DEF",
+          "name": "EMPTY",
+          "player_id": "0",
+          "position": null,
           "starter_slot": "DEF",
           "status": null,
-          "team": "CIN"
+          "team": null
         }
       ],
       "taxi": [
@@ -571,7 +581,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Tre' Harris",
           "player_id": "12509",
           "position": "WR",
@@ -583,12 +593,12 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
-          "name": "Omar Cooper Jr.",
-          "player_id": "13276",
+          "injury_status": null,
+          "name": "Harrison Wallace III",
+          "player_id": "13670",
           "position": "WR",
           "status": "Active",
-          "team": "NYJ"
+          "team": "ARI"
         }
       ]
     },
@@ -647,7 +657,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Quinshon Judkins",
           "player_id": "12512",
           "position": "RB",
@@ -671,11 +681,11 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": "Out",
+          "injury_status": "IR",
           "name": "Jadarian Price",
           "player_id": "13286",
           "position": "RB",
-          "status": "Active",
+          "status": "Inactive",
           "team": "SEA"
         },
         {
@@ -707,7 +717,7 @@
           "fantasy_positions": [
             "TE"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Darren Waller",
           "player_id": "2505",
           "position": "TE",
@@ -731,7 +741,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": "Sus",
           "name": "Tyreek Hill",
           "player_id": "3321",
           "position": "WR",
@@ -767,7 +777,7 @@
           "fantasy_positions": [
             "QB"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Joe Burrow",
           "player_id": "6770",
           "position": "QB",
@@ -817,11 +827,11 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": "Out",
+          "injury_status": "IR",
           "name": "Jadarian Price",
           "player_id": "13286",
           "position": "RB",
-          "status": "Active",
+          "status": "Inactive",
           "team": "SEA"
         },
         {
@@ -829,7 +839,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": "Sus",
           "name": "Tyreek Hill",
           "player_id": "3321",
           "position": "WR",
@@ -916,7 +926,7 @@
           "fantasy_positions": [
             "QB"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Joe Burrow",
           "player_id": "6770",
           "position": "QB",
@@ -942,7 +952,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Quinshon Judkins",
           "player_id": "12512",
           "position": "RB",
@@ -981,7 +991,7 @@
           "fantasy_positions": [
             "TE"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Darren Waller",
           "player_id": "2505",
           "position": "TE",
@@ -1197,7 +1207,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Mike Evans",
           "player_id": "2216",
           "position": "WR",
@@ -1269,7 +1279,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "DeVonta Smith",
           "player_id": "7525",
           "position": "WR",
@@ -1433,7 +1443,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 20,
-        "waiver_position": 12,
+        "waiver_position": 11,
         "wins": 4
       },
       "starters": [
@@ -1481,7 +1491,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Mike Evans",
           "player_id": "2216",
           "position": "WR",
@@ -1520,7 +1530,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "DeVonta Smith",
           "player_id": "7525",
           "position": "WR",
@@ -1687,7 +1697,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "KC Concepcion Jr.",
           "player_id": "13298",
           "position": "WR",
@@ -1711,7 +1721,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Zachariah Branch",
           "player_id": "13320",
           "position": "WR",
@@ -1971,7 +1981,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 16,
-        "waiver_position": 7,
+        "waiver_position": 6,
         "wins": 8
       },
       "starters": [
@@ -2071,7 +2081,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "KC Concepcion Jr.",
           "player_id": "13298",
           "position": "WR",
@@ -2160,7 +2170,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Zachariah Branch",
           "player_id": "13320",
           "position": "WR",
@@ -2224,7 +2234,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Matthew Golden",
           "player_id": "12501",
           "position": "WR",
@@ -2236,7 +2246,7 @@
           "fantasy_positions": [
             "TE"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Harold Fannin Jr.",
           "player_id": "12506",
           "position": "TE",
@@ -2344,7 +2354,7 @@
           "fantasy_positions": [
             "QB"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Matthew Stafford",
           "player_id": "421",
           "position": "QB",
@@ -2404,7 +2414,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "DeMario Douglas",
           "player_id": "9501",
           "position": "WR",
@@ -2580,7 +2590,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "DeMario Douglas",
           "player_id": "9501",
           "position": "WR",
@@ -2593,7 +2603,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Matthew Golden",
           "player_id": "12501",
           "position": "WR",
@@ -2606,7 +2616,7 @@
           "fantasy_positions": [
             "TE"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Harold Fannin Jr.",
           "player_id": "12506",
           "position": "TE",
@@ -2632,7 +2642,7 @@
           "fantasy_positions": [
             "QB"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Matthew Stafford",
           "player_id": "421",
           "position": "QB",
@@ -2845,7 +2855,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Denzel Boston",
           "player_id": "13346",
           "position": "WR",
@@ -2953,7 +2963,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Tank Dell",
           "player_id": "9502",
           "position": "WR",
@@ -3015,7 +3025,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Denzel Boston",
           "player_id": "13346",
           "position": "WR",
@@ -3039,7 +3049,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Tank Dell",
           "player_id": "9502",
           "position": "WR",
@@ -3093,7 +3103,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 20,
-        "waiver_position": 9,
+        "waiver_position": 8,
         "wins": 5
       },
       "starters": [
@@ -3466,7 +3476,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "D'Andre Swift",
           "player_id": "6790",
           "position": "RB",
@@ -3640,7 +3650,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "D'Andre Swift",
           "player_id": "6790",
           "position": "RB",
@@ -3823,11 +3833,11 @@
           "fantasy_positions": [
             "QB"
           ],
-          "injury_status": "Out",
+          "injury_status": "IR",
           "name": "Michael Penix Jr.",
           "player_id": "11559",
           "position": "QB",
-          "status": "Active",
+          "status": "Inactive",
           "team": "ATL"
         },
         {
@@ -3871,7 +3881,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Malik Nabers",
           "player_id": "11632",
           "position": "WR",
@@ -4077,11 +4087,11 @@
           "fantasy_positions": [
             "QB"
           ],
-          "injury_status": "Out",
+          "injury_status": "IR",
           "name": "Michael Penix Jr.",
           "player_id": "11559",
           "position": "QB",
-          "status": "Active",
+          "status": "Inactive",
           "team": "ATL"
         },
         {
@@ -4191,7 +4201,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 100,
-        "waiver_position": 11,
+        "waiver_position": 10,
         "wins": 6
       },
       "starters": [
@@ -4252,7 +4262,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Malik Nabers",
           "player_id": "11632",
           "position": "WR",
@@ -4382,7 +4392,7 @@
           "fantasy_positions": [
             "QB"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Caleb Williams",
           "player_id": "11560",
           "position": "QB",
@@ -4526,7 +4536,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Christian Watson",
           "player_id": "8167",
           "position": "WR",
@@ -4612,7 +4622,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Christian Watson",
           "player_id": "8167",
           "position": "WR",
@@ -4665,7 +4675,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 0,
-        "waiver_position": 6,
+        "waiver_position": 5,
         "wins": 6
       },
       "starters": [
@@ -4674,7 +4684,7 @@
           "fantasy_positions": [
             "QB"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Caleb Williams",
           "player_id": "11560",
           "position": "QB",
@@ -5539,7 +5549,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Josh Jacobs",
           "player_id": "5850",
           "position": "RB",
@@ -5734,7 +5744,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 19,
-        "waiver_position": 10,
+        "waiver_position": 9,
         "wins": 3
       },
       "starters": [
@@ -5821,7 +5831,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Josh Jacobs",
           "player_id": "5850",
           "position": "RB",
@@ -6045,18 +6055,6 @@
         {
           "active": true,
           "fantasy_positions": [
-            "QB"
-          ],
-          "injury_status": null,
-          "name": "Geno Smith",
-          "player_id": "1373",
-          "position": "QB",
-          "status": "Active",
-          "team": "NYJ"
-        },
-        {
-          "active": true,
-          "fantasy_positions": [
             "WR"
           ],
           "injury_status": "IR",
@@ -6083,11 +6081,11 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": null,
+          "injury_status": "IR",
           "name": "David Montgomery",
           "player_id": "5892",
           "position": "RB",
-          "status": "Active",
+          "status": "Inactive",
           "team": "HOU"
         },
         {
@@ -6167,6 +6165,18 @@
         {
           "active": true,
           "fantasy_positions": [
+            "TE"
+          ],
+          "injury_status": null,
+          "name": "Sam LaPorta",
+          "player_id": "10859",
+          "position": "TE",
+          "status": "Active",
+          "team": "DET"
+        },
+        {
+          "active": true,
+          "fantasy_positions": [
             "WR"
           ],
           "injury_status": "Out",
@@ -6175,18 +6185,6 @@
           "position": "WR",
           "status": "Active",
           "team": "WAS"
-        },
-        {
-          "active": true,
-          "fantasy_positions": [
-            "QB"
-          ],
-          "injury_status": null,
-          "name": "Geno Smith",
-          "player_id": "1373",
-          "position": "QB",
-          "status": "Active",
-          "team": "NYJ"
         },
         {
           "active": true,
@@ -6205,24 +6203,24 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": null,
+          "injury_status": "IR",
           "name": "David Montgomery",
           "player_id": "5892",
           "position": "RB",
-          "status": "Active",
+          "status": "Inactive",
           "team": "HOU"
         },
         {
           "active": true,
           "fantasy_positions": [
-            "WR"
+            "RB"
           ],
-          "injury_status": null,
-          "name": "Zay Flowers",
-          "player_id": "9997",
-          "position": "WR",
+          "injury_status": "Questionable",
+          "name": "Javonte Williams",
+          "player_id": "7588",
+          "position": "RB",
           "status": "Active",
-          "team": "BAL"
+          "team": "DAL"
         }
       ],
       "co_owners": [],
@@ -6271,7 +6269,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 165,
-        "waiver_position": 8,
+        "waiver_position": 7,
         "wins": 8
       },
       "starters": [
@@ -6293,13 +6291,13 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": "Questionable",
-          "name": "Javonte Williams",
-          "player_id": "7588",
+          "injury_status": null,
+          "name": "Jacory Croskey-Merritt",
+          "player_id": "12533",
           "position": "RB",
           "starter_slot": "RB",
           "status": "Active",
-          "team": "DAL"
+          "team": "WAS"
         },
         {
           "active": true,
@@ -6346,25 +6344,25 @@
             "TE"
           ],
           "injury_status": null,
-          "name": "Sam LaPorta",
-          "player_id": "10859",
+          "name": "AJ Barner",
+          "player_id": "11603",
           "position": "TE",
           "starter_slot": "TE",
           "status": "Active",
-          "team": "DET"
+          "team": "SEA"
         },
         {
           "active": true,
           "fantasy_positions": [
-            "RB"
+            "WR"
           ],
           "injury_status": null,
-          "name": "Jacory Croskey-Merritt",
-          "player_id": "12533",
-          "position": "RB",
+          "name": "Zay Flowers",
+          "player_id": "9997",
+          "position": "WR",
           "starter_slot": "FLEX",
           "status": "Active",
-          "team": "WAS"
+          "team": "BAL"
         },
         {
           "active": true,
@@ -6418,18 +6416,6 @@
           "position": "QB",
           "status": "Active",
           "team": "NYG"
-        },
-        {
-          "active": true,
-          "fantasy_positions": [
-            "TE"
-          ],
-          "injury_status": null,
-          "name": "AJ Barner",
-          "player_id": "11603",
-          "position": "TE",
-          "status": "Active",
-          "team": "SEA"
         },
         {
           "active": true,
