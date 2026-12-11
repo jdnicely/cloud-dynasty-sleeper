@@ -46,16 +46,14 @@
           "team": "NYG"
         },
         {
-          "active": true,
-          "fantasy_positions": [
-            "QB"
-          ],
+          "active": null,
+          "fantasy_positions": null,
           "injury_status": null,
-          "name": "Kyle McCord",
-          "player_id": "12494",
-          "position": "QB",
-          "status": "Active",
-          "team": "MIA"
+          "name": "11729",
+          "player_id": "11729",
+          "position": null,
+          "status": null,
+          "team": null
         },
         {
           "active": true,
@@ -288,16 +286,14 @@
       ],
       "bench": [
         {
-          "active": true,
-          "fantasy_positions": [
-            "QB"
-          ],
+          "active": null,
+          "fantasy_positions": null,
           "injury_status": null,
-          "name": "Fernando Mendoza",
-          "player_id": "13269",
-          "position": "QB",
-          "status": "Active",
-          "team": "LV"
+          "name": "11729",
+          "player_id": "11729",
+          "position": null,
+          "status": null,
+          "team": null
         },
         {
           "active": true,
@@ -346,18 +342,6 @@
           "position": "RB",
           "status": "Active",
           "team": "LAR"
-        },
-        {
-          "active": true,
-          "fantasy_positions": [
-            "DEF"
-          ],
-          "injury_status": null,
-          "name": "Chicago Bears",
-          "player_id": "CHI",
-          "position": "DEF",
-          "status": null,
-          "team": "CHI"
         }
       ],
       "co_owners": [],
@@ -528,15 +512,17 @@
           "team": "HOU"
         },
         {
-          "active": null,
-          "fantasy_positions": null,
+          "active": true,
+          "fantasy_positions": [
+            "DEF"
+          ],
           "injury_status": null,
-          "name": "EMPTY",
-          "player_id": "0",
-          "position": null,
+          "name": "Chicago Bears",
+          "player_id": "CHI",
+          "position": "DEF",
           "starter_slot": "DEF",
           "status": null,
-          "team": null
+          "team": "CHI"
         }
       ],
       "taxi": [
@@ -551,18 +537,6 @@
           "position": "WR",
           "status": "Active",
           "team": "KC"
-        },
-        {
-          "active": true,
-          "fantasy_positions": [
-            "QB"
-          ],
-          "injury_status": null,
-          "name": "Kyle McCord",
-          "player_id": "12494",
-          "position": "QB",
-          "status": "Active",
-          "team": "MIA"
         },
         {
           "active": true,
@@ -587,6 +561,18 @@
           "position": "WR",
           "status": "Active",
           "team": "LAC"
+        },
+        {
+          "active": true,
+          "fantasy_positions": [
+            "QB"
+          ],
+          "injury_status": null,
+          "name": "Fernando Mendoza",
+          "player_id": "13269",
+          "position": "QB",
+          "status": "Active",
+          "team": "LV"
         },
         {
           "active": true,
@@ -5074,14 +5060,14 @@
         {
           "active": true,
           "fantasy_positions": [
-            "TE"
+            "RB"
           ],
-          "injury_status": "Out",
-          "name": "Colston Loveland",
-          "player_id": "12517",
-          "position": "TE",
+          "injury_status": "Questionable",
+          "name": "Ollie Gordon II",
+          "player_id": "12495",
+          "position": "RB",
           "status": "Active",
-          "team": "CHI"
+          "team": "MIA"
         },
         {
           "active": true,
@@ -5200,13 +5186,13 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": "Questionable",
-          "name": "Ollie Gordon II",
-          "player_id": "12495",
+          "injury_status": null,
+          "name": "Saquon Barkley",
+          "player_id": "4866",
           "position": "RB",
           "starter_slot": "RB",
           "status": "Active",
-          "team": "MIA"
+          "team": "PHI"
         },
         {
           "active": true,
@@ -5266,12 +5252,12 @@
             "RB"
           ],
           "injury_status": null,
-          "name": "Saquon Barkley",
-          "player_id": "4866",
+          "name": "Woody Marks",
+          "player_id": "12474",
           "position": "RB",
           "starter_slot": "FLEX",
           "status": "Active",
-          "team": "PHI"
+          "team": "HOU"
         },
         {
           "active": true,
@@ -5341,14 +5327,14 @@
         {
           "active": true,
           "fantasy_positions": [
-            "RB"
+            "TE"
           ],
-          "injury_status": null,
-          "name": "Woody Marks",
-          "player_id": "12474",
-          "position": "RB",
+          "injury_status": "Out",
+          "name": "Colston Loveland",
+          "player_id": "12517",
+          "position": "TE",
           "status": "Active",
-          "team": "HOU"
+          "team": "CHI"
         },
         {
           "active": true,
