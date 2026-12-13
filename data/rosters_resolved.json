@@ -38,18 +38,6 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": "Questionable",
-          "name": "Tyrone Tracy Jr.",
-          "player_id": "11655",
-          "position": "RB",
-          "status": "Active",
-          "team": "NYG"
-        },
-        {
-          "active": true,
-          "fantasy_positions": [
-            "RB"
-          ],
           "injury_status": null,
           "name": "Sione Vaki",
           "player_id": "11729",
@@ -290,26 +278,14 @@
         {
           "active": true,
           "fantasy_positions": [
-            "RB"
-          ],
-          "injury_status": "Questionable",
-          "name": "Tyrone Tracy Jr.",
-          "player_id": "11655",
-          "position": "RB",
-          "status": "Active",
-          "team": "NYG"
-        },
-        {
-          "active": true,
-          "fantasy_positions": [
-            "RB"
+            "WR"
           ],
           "injury_status": null,
-          "name": "Sione Vaki",
-          "player_id": "11729",
-          "position": "RB",
+          "name": "Omar Cooper Jr.",
+          "player_id": "13276",
+          "position": "WR",
           "status": "Active",
-          "team": "DET"
+          "team": "NYJ"
         },
         {
           "active": true,
@@ -479,15 +455,15 @@
         {
           "active": true,
           "fantasy_positions": [
-            "WR"
+            "RB"
           ],
           "injury_status": null,
-          "name": "Omar Cooper Jr.",
-          "player_id": "13276",
-          "position": "WR",
+          "name": "Sione Vaki",
+          "player_id": "11729",
+          "position": "RB",
           "starter_slot": "FLEX",
           "status": "Active",
-          "team": "NYJ"
+          "team": "DET"
         },
         {
           "active": true,
@@ -1879,18 +1855,6 @@
         {
           "active": true,
           "fantasy_positions": [
-            "TE"
-          ],
-          "injury_status": "Questionable",
-          "name": "Brock Bowers",
-          "player_id": "11604",
-          "position": "TE",
-          "status": "Active",
-          "team": "LV"
-        },
-        {
-          "active": true,
-          "fantasy_positions": [
             "K"
           ],
           "injury_status": null,
@@ -1911,6 +1875,18 @@
           "position": "RB",
           "status": "Active",
           "team": "PIT"
+        },
+        {
+          "active": true,
+          "fantasy_positions": [
+            "RB"
+          ],
+          "injury_status": "Questionable",
+          "name": "Jahmyr Gibbs",
+          "player_id": "9221",
+          "position": "RB",
+          "status": "Active",
+          "team": "DET"
         },
         {
           "active": true,
@@ -1993,13 +1969,13 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": "Questionable",
-          "name": "Jahmyr Gibbs",
-          "player_id": "9221",
+          "injury_status": null,
+          "name": "Mike Washington Jr.",
+          "player_id": "13305",
           "position": "RB",
           "starter_slot": "RB",
           "status": "Active",
-          "team": "DET"
+          "team": "LV"
         },
         {
           "active": true,
@@ -2069,15 +2045,15 @@
         {
           "active": true,
           "fantasy_positions": [
-            "WR"
+            "TE"
           ],
-          "injury_status": null,
-          "name": "KC Concepcion Jr.",
-          "player_id": "13298",
-          "position": "WR",
+          "injury_status": "Questionable",
+          "name": "Brock Bowers",
+          "player_id": "11604",
+          "position": "TE",
           "starter_slot": "SUPER_FLEX",
           "status": "Active",
-          "team": "CLE"
+          "team": "LV"
         },
         {
           "active": true,
@@ -2146,14 +2122,14 @@
         {
           "active": true,
           "fantasy_positions": [
-            "RB"
+            "WR"
           ],
           "injury_status": null,
-          "name": "Mike Washington Jr.",
-          "player_id": "13305",
-          "position": "RB",
+          "name": "KC Concepcion Jr.",
+          "player_id": "13298",
+          "position": "WR",
           "status": "Active",
-          "team": "LV"
+          "team": "CLE"
         },
         {
           "active": true,
@@ -3538,18 +3514,6 @@
         {
           "active": true,
           "fantasy_positions": [
-            "WR"
-          ],
-          "injury_status": null,
-          "name": "Keenan Allen",
-          "player_id": "1479",
-          "position": "WR",
-          "status": "Active",
-          "team": "SF"
-        },
-        {
-          "active": true,
-          "fantasy_positions": [
             "QB"
           ],
           "injury_status": null,
@@ -3558,6 +3522,18 @@
           "position": "QB",
           "status": "Active",
           "team": "MIN"
+        },
+        {
+          "active": true,
+          "fantasy_positions": [
+            "RB"
+          ],
+          "injury_status": "Questionable",
+          "name": "D'Andre Swift",
+          "player_id": "6790",
+          "position": "RB",
+          "status": "Active",
+          "team": "CHI"
         }
       ],
       "co_owners": [],
@@ -3656,12 +3632,12 @@
             "WR"
           ],
           "injury_status": null,
-          "name": "Chris Olave",
-          "player_id": "8144",
+          "name": "Keenan Allen",
+          "player_id": "1479",
           "position": "WR",
           "starter_slot": "WR",
           "status": "Active",
-          "team": "NO"
+          "team": "SF"
         },
         {
           "active": true,
@@ -3679,15 +3655,15 @@
         {
           "active": true,
           "fantasy_positions": [
-            "RB"
+            "WR"
           ],
-          "injury_status": "Questionable",
-          "name": "D'Andre Swift",
-          "player_id": "6790",
-          "position": "RB",
+          "injury_status": null,
+          "name": "Chris Olave",
+          "player_id": "8144",
+          "position": "WR",
           "starter_slot": "FLEX",
           "status": "Active",
-          "team": "CHI"
+          "team": "NO"
         },
         {
           "active": true,
@@ -3932,6 +3908,18 @@
             "QB"
           ],
           "injury_status": null,
+          "name": "Geno Smith",
+          "player_id": "1373",
+          "position": "QB",
+          "status": "Active",
+          "team": "NYJ"
+        },
+        {
+          "active": true,
+          "fantasy_positions": [
+            "QB"
+          ],
+          "injury_status": null,
           "name": "Jacoby Brissett",
           "player_id": "3257",
           "position": "QB",
@@ -4051,14 +4039,14 @@
         {
           "active": true,
           "fantasy_positions": [
-            "RB"
+            "QB"
           ],
           "injury_status": null,
-          "name": "Braelon Allen",
-          "player_id": "11576",
-          "position": "RB",
+          "name": "Jacoby Brissett",
+          "player_id": "3257",
+          "position": "QB",
           "status": "Active",
-          "team": "NYJ"
+          "team": "BAL"
         },
         {
           "active": true,
@@ -4165,12 +4153,12 @@
             "QB"
           ],
           "injury_status": null,
-          "name": "Jacoby Brissett",
-          "player_id": "3257",
+          "name": "Geno Smith",
+          "player_id": "1373",
           "position": "QB",
           "starter_slot": "QB",
           "status": "Active",
-          "team": "BAL"
+          "team": "NYJ"
         },
         {
           "active": true,
@@ -4291,6 +4279,18 @@
         }
       ],
       "taxi": [
+        {
+          "active": true,
+          "fantasy_positions": [
+            "RB"
+          ],
+          "injury_status": null,
+          "name": "Braelon Allen",
+          "player_id": "11576",
+          "position": "RB",
+          "status": "Active",
+          "team": "NYJ"
+        },
         {
           "active": true,
           "fantasy_positions": [
@@ -4555,18 +4555,6 @@
             "RB"
           ],
           "injury_status": null,
-          "name": "Dylan Sampson",
-          "player_id": "12469",
-          "position": "RB",
-          "status": "Active",
-          "team": "CLE"
-        },
-        {
-          "active": true,
-          "fantasy_positions": [
-            "RB"
-          ],
-          "injury_status": null,
           "name": "RJ Harvey",
           "player_id": "12489",
           "position": "RB",
@@ -4579,23 +4567,35 @@
             "WR"
           ],
           "injury_status": null,
-          "name": "Christian Watson",
-          "player_id": "8167",
+          "name": "Malachi Fields",
+          "player_id": "13285",
           "position": "WR",
           "status": "Active",
-          "team": "GB"
+          "team": "NYG"
         },
         {
           "active": true,
           "fantasy_positions": [
-            "QB"
+            "RB"
           ],
           "injury_status": null,
-          "name": "Brock Purdy",
-          "player_id": "8183",
-          "position": "QB",
+          "name": "Tyler Allgeier",
+          "player_id": "8132",
+          "position": "RB",
           "status": "Active",
-          "team": "SF"
+          "team": "ARI"
+        },
+        {
+          "active": true,
+          "fantasy_positions": [
+            "WR"
+          ],
+          "injury_status": null,
+          "name": "Khalil Shakir",
+          "player_id": "8134",
+          "position": "WR",
+          "status": "Active",
+          "team": "BUF"
         },
         {
           "active": true,
@@ -4603,11 +4603,11 @@
             "DEF"
           ],
           "injury_status": null,
-          "name": "Seattle Seahawks",
-          "player_id": "SEA",
+          "name": "Detroit Lions",
+          "player_id": "DET",
           "position": "DEF",
           "status": null,
-          "team": "SEA"
+          "team": "DET"
         }
       ],
       "co_owners": [],
@@ -4654,12 +4654,12 @@
             "RB"
           ],
           "injury_status": null,
-          "name": "Tyler Allgeier",
-          "player_id": "8132",
+          "name": "Dylan Sampson",
+          "player_id": "12469",
           "position": "RB",
           "starter_slot": "RB",
           "status": "Active",
-          "team": "ARI"
+          "team": "CLE"
         },
         {
           "active": true,
@@ -4680,12 +4680,12 @@
             "WR"
           ],
           "injury_status": null,
-          "name": "Khalil Shakir",
-          "player_id": "8134",
+          "name": "Christian Watson",
+          "player_id": "8167",
           "position": "WR",
           "starter_slot": "WR",
           "status": "Active",
-          "team": "BUF"
+          "team": "GB"
         },
         {
           "active": true,
@@ -4693,12 +4693,12 @@
             "WR"
           ],
           "injury_status": null,
-          "name": "Malachi Fields",
-          "player_id": "13285",
+          "name": "Drake London",
+          "player_id": "8112",
           "position": "WR",
           "starter_slot": "WR",
           "status": "Active",
-          "team": "NYG"
+          "team": "ATL"
         },
         {
           "active": true,
@@ -4729,15 +4729,15 @@
         {
           "active": true,
           "fantasy_positions": [
-            "WR"
+            "QB"
           ],
           "injury_status": null,
-          "name": "Drake London",
-          "player_id": "8112",
-          "position": "WR",
+          "name": "Brock Purdy",
+          "player_id": "8183",
+          "position": "QB",
           "starter_slot": "SUPER_FLEX",
           "status": "Active",
-          "team": "ATL"
+          "team": "SF"
         },
         {
           "active": true,
@@ -4758,12 +4758,12 @@
             "DEF"
           ],
           "injury_status": null,
-          "name": "Detroit Lions",
-          "player_id": "DET",
+          "name": "Seattle Seahawks",
+          "player_id": "SEA",
           "position": "DEF",
           "starter_slot": "DEF",
           "status": null,
-          "team": "DET"
+          "team": "SEA"
         }
       ],
       "taxi": [
