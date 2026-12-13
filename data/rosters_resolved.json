@@ -38,11 +38,11 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": "IR",
+          "injury_status": "Questionable",
           "name": "Tyrone Tracy Jr.",
           "player_id": "11655",
           "position": "RB",
-          "status": "Inactive",
+          "status": "Active",
           "team": "NYG"
         },
         {
@@ -292,6 +292,18 @@
           "fantasy_positions": [
             "RB"
           ],
+          "injury_status": "Questionable",
+          "name": "Tyrone Tracy Jr.",
+          "player_id": "11655",
+          "position": "RB",
+          "status": "Active",
+          "team": "NYG"
+        },
+        {
+          "active": true,
+          "fantasy_positions": [
+            "RB"
+          ],
           "injury_status": null,
           "name": "Sione Vaki",
           "player_id": "11729",
@@ -356,18 +368,6 @@
         "username": null
       },
       "reserve": [
-        {
-          "active": true,
-          "fantasy_positions": [
-            "RB"
-          ],
-          "injury_status": "IR",
-          "name": "Tyrone Tracy Jr.",
-          "player_id": "11655",
-          "position": "RB",
-          "status": "Inactive",
-          "team": "NYG"
-        },
         {
           "active": true,
           "fantasy_positions": [
@@ -755,7 +755,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Jakobi Meyers",
           "player_id": "5947",
           "position": "WR",
@@ -841,7 +841,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Jakobi Meyers",
           "player_id": "5947",
           "position": "WR",
@@ -1305,7 +1305,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "name": "Parker Washington",
           "player_id": "9487",
           "position": "WR",
@@ -1379,7 +1379,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "name": "Parker Washington",
           "player_id": "9487",
           "position": "WR",
@@ -3919,7 +3919,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "name": "Seth McGowan",
           "player_id": "13424",
           "position": "RB",
@@ -4332,7 +4332,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "name": "Seth McGowan",
           "player_id": "13424",
           "position": "RB",
@@ -4992,11 +4992,11 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": "IR",
+          "injury_status": "Questionable",
           "name": "Tank Bigsby",
           "player_id": "9225",
           "position": "RB",
-          "status": "Inactive",
+          "status": "Active",
           "team": "PHI"
         },
         {
@@ -5135,11 +5135,11 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": "IR",
+          "injury_status": "Questionable",
           "name": "Tank Bigsby",
           "player_id": "9225",
           "position": "RB",
-          "status": "Inactive",
+          "status": "Active",
           "team": "PHI"
         },
         {
