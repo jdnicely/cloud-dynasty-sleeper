@@ -1193,6 +1193,16 @@
           "team": "SF"
         },
         {
+          "active": null,
+          "fantasy_positions": null,
+          "injury_status": null,
+          "name": "2359",
+          "player_id": "2359",
+          "position": null,
+          "status": null,
+          "team": null
+        },
+        {
           "active": true,
           "fantasy_positions": [
             "TE"
@@ -1215,18 +1225,6 @@
           "position": "RB",
           "status": "Active",
           "team": "NO"
-        },
-        {
-          "active": true,
-          "fantasy_positions": [
-            "TE"
-          ],
-          "injury_status": null,
-          "name": "Evan Engram",
-          "player_id": "4066",
-          "position": "TE",
-          "status": "Active",
-          "team": "DEN"
         },
         {
           "active": true,
@@ -1305,6 +1303,18 @@
         {
           "active": true,
           "fantasy_positions": [
+            "RB"
+          ],
+          "injury_status": null,
+          "name": "Chris Rodriguez Jr.",
+          "player_id": "10219",
+          "position": "RB",
+          "status": "Active",
+          "team": "JAX"
+        },
+        {
+          "active": true,
+          "fantasy_positions": [
             "K"
           ],
           "injury_status": null,
@@ -1337,18 +1347,6 @@
           "position": "RB",
           "status": "Active",
           "team": "NO"
-        },
-        {
-          "active": true,
-          "fantasy_positions": [
-            "TE"
-          ],
-          "injury_status": null,
-          "name": "Evan Engram",
-          "player_id": "4066",
-          "position": "TE",
-          "status": "Active",
-          "team": "DEN"
         },
         {
           "active": true,
@@ -1440,17 +1438,15 @@
           "team": "IND"
         },
         {
-          "active": true,
-          "fantasy_positions": [
-            "RB"
-          ],
+          "active": null,
+          "fantasy_positions": null,
           "injury_status": null,
-          "name": "Chris Rodriguez Jr.",
-          "player_id": "10219",
-          "position": "RB",
+          "name": "2359",
+          "player_id": "2359",
+          "position": null,
           "starter_slot": "RB",
-          "status": "Active",
-          "team": "JAX"
+          "status": null,
+          "team": null
         },
         {
           "active": true,
