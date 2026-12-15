@@ -38,18 +38,6 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": "Out",
-          "name": "Sione Vaki",
-          "player_id": "11729",
-          "position": "RB",
-          "status": "Active",
-          "team": "DET"
-        },
-        {
-          "active": true,
-          "fantasy_positions": [
-            "RB"
-          ],
           "injury_status": null,
           "name": "Kaleb Johnson",
           "player_id": "12504",
@@ -314,18 +302,6 @@
         {
           "active": true,
           "fantasy_positions": [
-            "WR"
-          ],
-          "injury_status": "IR",
-          "name": "A.J. Brown",
-          "player_id": "5859",
-          "position": "WR",
-          "status": "Inactive",
-          "team": "NE"
-        },
-        {
-          "active": true,
-          "fantasy_positions": [
             "RB"
           ],
           "injury_status": null,
@@ -355,18 +331,30 @@
           "position": "QB",
           "status": "Inactive",
           "team": "BAL"
+        },
+        {
+          "active": true,
+          "fantasy_positions": [
+            "WR"
+          ],
+          "injury_status": "IR",
+          "name": "A.J. Brown",
+          "player_id": "5859",
+          "position": "WR",
+          "status": "Inactive",
+          "team": "NE"
         }
       ],
       "roster_id": 1,
       "settings": {
         "division": 1,
-        "fpts": 1452,
-        "fpts_against": 1417,
-        "fpts_against_decimal": 54,
-        "fpts_decimal": 82,
-        "losses": 6,
-        "ppts": 1685,
-        "ppts_decimal": 72,
+        "fpts": 1584,
+        "fpts_against": 1585,
+        "fpts_against_decimal": 32,
+        "fpts_decimal": 14,
+        "losses": 7,
+        "ppts": 1822,
+        "ppts_decimal": 24,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 93,
@@ -453,17 +441,15 @@
           "team": "ATL"
         },
         {
-          "active": true,
-          "fantasy_positions": [
-            "RB"
-          ],
-          "injury_status": "Out",
-          "name": "Sione Vaki",
-          "player_id": "11729",
-          "position": "RB",
+          "active": null,
+          "fantasy_positions": null,
+          "injury_status": null,
+          "name": "EMPTY",
+          "player_id": "0",
+          "position": null,
           "starter_slot": "FLEX",
-          "status": "Active",
-          "team": "DET"
+          "status": null,
+          "team": null
         },
         {
           "active": true,
@@ -873,13 +859,13 @@
       "roster_id": 2,
       "settings": {
         "division": 2,
-        "fpts": 1297,
-        "fpts_against": 1539,
-        "fpts_against_decimal": 8,
-        "fpts_decimal": 68,
-        "losses": 8,
-        "ppts": 1522,
-        "ppts_decimal": 90,
+        "fpts": 1365,
+        "fpts_against": 1641,
+        "fpts_against_decimal": 24,
+        "fpts_decimal": 38,
+        "losses": 9,
+        "ppts": 1618,
+        "ppts_decimal": 0,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 27,
@@ -1052,7 +1038,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": null,
+          "injury_status": "Out",
           "name": "Chris Rodriguez Jr.",
           "player_id": "10219",
           "position": "RB",
@@ -1185,7 +1171,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Mike Evans",
           "player_id": "2216",
           "position": "WR",
@@ -1193,14 +1179,16 @@
           "team": "SF"
         },
         {
-          "active": null,
-          "fantasy_positions": null,
+          "active": true,
+          "fantasy_positions": [
+            "RB"
+          ],
           "injury_status": null,
-          "name": "2359",
+          "name": "Ameer Abdullah",
           "player_id": "2359",
-          "position": null,
-          "status": null,
-          "team": null
+          "position": "RB",
+          "status": "Active",
+          "team": "JAX"
         },
         {
           "active": true,
@@ -1305,7 +1293,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": null,
+          "injury_status": "Out",
           "name": "Chris Rodriguez Jr.",
           "player_id": "10219",
           "position": "RB",
@@ -1397,13 +1385,13 @@
       "roster_id": 3,
       "settings": {
         "division": 3,
-        "fpts": 1496,
-        "fpts_against": 1635,
-        "fpts_against_decimal": 32,
-        "fpts_decimal": 8,
-        "losses": 9,
-        "ppts": 1747,
-        "ppts_decimal": 58,
+        "fpts": 1560,
+        "fpts_against": 1733,
+        "fpts_against_decimal": 38,
+        "fpts_decimal": 38,
+        "losses": 10,
+        "ppts": 1826,
+        "ppts_decimal": 78,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 20,
@@ -1438,22 +1426,24 @@
           "team": "IND"
         },
         {
-          "active": null,
-          "fantasy_positions": null,
+          "active": true,
+          "fantasy_positions": [
+            "RB"
+          ],
           "injury_status": null,
-          "name": "2359",
+          "name": "Ameer Abdullah",
           "player_id": "2359",
-          "position": null,
+          "position": "RB",
           "starter_slot": "RB",
-          "status": null,
-          "team": null
+          "status": "Active",
+          "team": "JAX"
         },
         {
           "active": true,
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Mike Evans",
           "player_id": "2216",
           "position": "WR",
@@ -1647,7 +1637,7 @@
           "fantasy_positions": [
             "QB"
           ],
-          "injury_status": null,
+          "injury_status": "Out",
           "name": "Drew Allar",
           "player_id": "13289",
           "position": "QB",
@@ -1743,7 +1733,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Rico Dowdle",
           "player_id": "7021",
           "position": "RB",
@@ -1865,7 +1855,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Rico Dowdle",
           "player_id": "7021",
           "position": "RB",
@@ -1933,13 +1923,13 @@
       "roster_id": 4,
       "settings": {
         "division": 1,
-        "fpts": 1808,
-        "fpts_against": 1687,
-        "fpts_against_decimal": 52,
-        "fpts_decimal": 72,
-        "losses": 5,
-        "ppts": 1912,
-        "ppts_decimal": 36,
+        "fpts": 1916,
+        "fpts_against": 1802,
+        "fpts_against_decimal": 40,
+        "fpts_decimal": 76,
+        "losses": 6,
+        "ppts": 2028,
+        "ppts_decimal": 80,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 16,
@@ -2108,7 +2098,7 @@
           "fantasy_positions": [
             "QB"
           ],
-          "injury_status": null,
+          "injury_status": "Out",
           "name": "Drew Allar",
           "player_id": "13289",
           "position": "QB",
@@ -2494,18 +2484,18 @@
       "roster_id": 5,
       "settings": {
         "division": 2,
-        "fpts": 1476,
-        "fpts_against": 1403,
-        "fpts_against_decimal": 76,
-        "fpts_decimal": 98,
+        "fpts": 1579,
+        "fpts_against": 1471,
+        "fpts_against_decimal": 46,
+        "fpts_decimal": 14,
         "losses": 5,
-        "ppts": 1734,
-        "ppts_decimal": 16,
+        "ppts": 1850,
+        "ppts_decimal": 22,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 0,
         "waiver_position": 4,
-        "wins": 8
+        "wins": 9
       },
       "starters": [
         {
@@ -2951,24 +2941,24 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Out",
-          "name": "Denzel Boston",
-          "player_id": "13346",
+          "injury_status": null,
+          "name": "Emeka Egbuka",
+          "player_id": "12514",
           "position": "WR",
           "status": "Active",
-          "team": "CLE"
+          "team": "TB"
         },
         {
           "active": true,
           "fantasy_positions": [
-            "TE"
+            "RB"
           ],
           "injury_status": null,
-          "name": "Mike Gesicki",
-          "player_id": "4993",
-          "position": "TE",
+          "name": "Kyle Monangai",
+          "player_id": "12534",
+          "position": "RB",
           "status": "Active",
-          "team": "CIN"
+          "team": "CHI"
         },
         {
           "active": true,
@@ -2985,14 +2975,14 @@
         {
           "active": true,
           "fantasy_positions": [
-            "RB"
+            "TE"
           ],
-          "injury_status": null,
-          "name": "Chase Brown",
-          "player_id": "9224",
-          "position": "RB",
+          "injury_status": "Out",
+          "name": "Tucker Kraft",
+          "player_id": "9484",
+          "position": "TE",
           "status": "Active",
-          "team": "CIN"
+          "team": "GB"
         },
         {
           "active": true,
@@ -3031,18 +3021,18 @@
       "roster_id": 6,
       "settings": {
         "division": 3,
-        "fpts": 1414,
-        "fpts_against": 1499,
-        "fpts_against_decimal": 38,
-        "fpts_decimal": 50,
+        "fpts": 1574,
+        "fpts_against": 1628,
+        "fpts_against_decimal": 14,
+        "fpts_decimal": 42,
         "losses": 8,
-        "ppts": 1723,
-        "ppts_decimal": 84,
+        "ppts": 1897,
+        "ppts_decimal": 80,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 20,
         "waiver_position": 8,
-        "wins": 5
+        "wins": 6
       },
       "starters": [
         {
@@ -3103,38 +3093,38 @@
             "WR"
           ],
           "injury_status": null,
-          "name": "Emeka Egbuka",
-          "player_id": "12514",
+          "name": "Pat Bryant",
+          "player_id": "12492",
           "position": "WR",
           "starter_slot": "WR",
           "status": "Active",
-          "team": "TB"
+          "team": "DEN"
         },
         {
           "active": true,
           "fantasy_positions": [
             "TE"
           ],
-          "injury_status": "Out",
-          "name": "Tucker Kraft",
-          "player_id": "9484",
+          "injury_status": null,
+          "name": "Mike Gesicki",
+          "player_id": "4993",
           "position": "TE",
           "starter_slot": "TE",
           "status": "Active",
-          "team": "GB"
+          "team": "CIN"
         },
         {
           "active": true,
           "fantasy_positions": [
-            "WR"
+            "RB"
           ],
           "injury_status": null,
-          "name": "Pat Bryant",
-          "player_id": "12492",
-          "position": "WR",
+          "name": "Chase Brown",
+          "player_id": "9224",
+          "position": "RB",
           "starter_slot": "FLEX",
           "status": "Active",
-          "team": "DEN"
+          "team": "CIN"
         },
         {
           "active": true,
@@ -3216,18 +3206,6 @@
         {
           "active": true,
           "fantasy_positions": [
-            "RB"
-          ],
-          "injury_status": null,
-          "name": "Kyle Monangai",
-          "player_id": "12534",
-          "position": "RB",
-          "status": "Active",
-          "team": "CHI"
-        },
-        {
-          "active": true,
-          "fantasy_positions": [
             "QB"
           ],
           "injury_status": "Out",
@@ -3236,6 +3214,18 @@
           "position": "QB",
           "status": "Active",
           "team": "ARI"
+        },
+        {
+          "active": true,
+          "fantasy_positions": [
+            "WR"
+          ],
+          "injury_status": "Out",
+          "name": "Denzel Boston",
+          "player_id": "13346",
+          "position": "WR",
+          "status": "Active",
+          "team": "CLE"
         }
       ]
     },
@@ -3556,18 +3546,18 @@
       "roster_id": 7,
       "settings": {
         "division": 1,
-        "fpts": 1490,
-        "fpts_against": 1456,
-        "fpts_against_decimal": 0,
-        "fpts_decimal": 2,
+        "fpts": 1604,
+        "fpts_against": 1564,
+        "fpts_against_decimal": 4,
+        "fpts_decimal": 90,
         "losses": 5,
-        "ppts": 1673,
-        "ppts_decimal": 90,
+        "ppts": 1795,
+        "ppts_decimal": 28,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 25,
         "waiver_position": 2,
-        "wins": 8
+        "wins": 9
       },
       "starters": [
         {
@@ -4129,13 +4119,13 @@
       "roster_id": 8,
       "settings": {
         "division": 2,
-        "fpts": 1596,
-        "fpts_against": 1698,
-        "fpts_against_decimal": 40,
-        "fpts_decimal": 70,
-        "losses": 7,
-        "ppts": 1833,
-        "ppts_decimal": 86,
+        "fpts": 1715,
+        "fpts_against": 1852,
+        "fpts_against_decimal": 94,
+        "fpts_decimal": 4,
+        "losses": 8,
+        "ppts": 1964,
+        "ppts_decimal": 98,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 100,
@@ -4617,13 +4607,13 @@
       "roster_id": 9,
       "settings": {
         "division": 3,
-        "fpts": 1488,
-        "fpts_against": 1444,
-        "fpts_against_decimal": 96,
-        "fpts_decimal": 99,
-        "losses": 7,
-        "ppts": 1656,
-        "ppts_decimal": 62,
+        "fpts": 1617,
+        "fpts_against": 1604,
+        "fpts_against_decimal": 88,
+        "fpts_decimal": 76,
+        "losses": 8,
+        "ppts": 1803,
+        "ppts_decimal": 98,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 0,
@@ -5154,18 +5144,18 @@
       "roster_id": 10,
       "settings": {
         "division": 1,
-        "fpts": 1761,
-        "fpts_against": 1495,
-        "fpts_against_decimal": 78,
-        "fpts_decimal": 84,
+        "fpts": 1929,
+        "fpts_against": 1627,
+        "fpts_against_decimal": 10,
+        "fpts_decimal": 62,
         "losses": 3,
-        "ppts": 1940,
-        "ppts_decimal": 6,
+        "ppts": 2110,
+        "ppts_decimal": 24,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 160,
         "waiver_position": 3,
-        "wins": 10
+        "wins": 11
       },
       "starters": [
         {
@@ -5405,7 +5395,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Bhayshul Tuten",
           "player_id": "12490",
           "position": "RB",
@@ -5513,7 +5503,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Deebo Samuel Sr.",
           "player_id": "5872",
           "position": "WR",
@@ -5599,7 +5589,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Bhayshul Tuten",
           "player_id": "12490",
           "position": "RB",
@@ -5623,7 +5613,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Deebo Samuel Sr.",
           "player_id": "5872",
           "position": "WR",
@@ -5686,18 +5676,18 @@
       "roster_id": 11,
       "settings": {
         "division": 2,
-        "fpts": 1394,
-        "fpts_against": 1496,
-        "fpts_against_decimal": 14,
-        "fpts_decimal": 38,
+        "fpts": 1548,
+        "fpts_against": 1614,
+        "fpts_against_decimal": 48,
+        "fpts_decimal": 92,
         "losses": 10,
-        "ppts": 1567,
-        "ppts_decimal": 30,
+        "ppts": 1731,
+        "ppts_decimal": 4,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 19,
         "waiver_position": 9,
-        "wins": 3
+        "wins": 4
       },
       "starters": [
         {
@@ -6057,7 +6047,7 @@
           "fantasy_positions": [
             "QB"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Trevor Lawrence",
           "player_id": "7523",
           "position": "QB",
@@ -6211,18 +6201,18 @@
       "roster_id": 12,
       "settings": {
         "division": 3,
-        "fpts": 1517,
-        "fpts_against": 1422,
-        "fpts_against_decimal": 44,
-        "fpts_decimal": 60,
+        "fpts": 1615,
+        "fpts_against": 1486,
+        "fpts_against_decimal": 74,
+        "fpts_decimal": 66,
         "losses": 5,
-        "ppts": 1740,
-        "ppts_decimal": 38,
+        "ppts": 1846,
+        "ppts_decimal": 18,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 165,
         "waiver_position": 7,
-        "wins": 8
+        "wins": 9
       },
       "starters": [
         {
@@ -6230,7 +6220,7 @@
           "fantasy_positions": [
             "QB"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Trevor Lawrence",
           "player_id": "7523",
           "position": "QB",
