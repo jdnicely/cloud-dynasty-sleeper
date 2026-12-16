@@ -143,10 +143,10 @@
     "hashtag": "#chrisrodriguezjr-NFL-JAX-24",
     "height": "71",
     "high_school": "Ola (GA)",
-    "injury_body_part": "Coach's Decision",
+    "injury_body_part": null,
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": "Out",
+    "injury_status": null,
     "kalshi_id": "679d8532-e29c-410d-a34b-3d13de37a65d",
     "last_name": "Rodriguez Jr.",
     "metadata": {
@@ -154,7 +154,7 @@
       "genius_id": "1077995",
       "rookie_year": "2023"
     },
-    "news_updated": 1797295550652,
+    "news_updated": 1797366903328,
     "number": 24,
     "oddsjam_id": "BB9F549BE535",
     "opta_id": null,
@@ -520,7 +520,7 @@
       "genius_id": "1076772",
       "rookie_year": "2023"
     },
-    "news_updated": 1797081951098,
+    "news_updated": 1797390006978,
     "number": 21,
     "oddsjam_id": "6F7A49554EAA",
     "opta_id": null,
@@ -1377,7 +1377,7 @@
       "genius_id": "1464096",
       "rookie_year": "2024"
     },
-    "news_updated": 1796177454944,
+    "news_updated": 1797389406422,
     "number": 32,
     "oddsjam_id": "D6F26D313E49",
     "opta_id": null,
@@ -1612,10 +1612,10 @@
     "hashtag": "#marshawnlloyd-NFL-GB-32",
     "height": "69",
     "high_school": "DeMatha Catholic (MD)",
-    "injury_body_part": "Coach's Decision",
+    "injury_body_part": null,
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": "Out",
+    "injury_status": null,
     "kalshi_id": "3957c011-d221-4b18-b1a8-7033f431b763",
     "last_name": "Lloyd",
     "metadata": {
@@ -1748,7 +1748,7 @@
       "injury_override_regular_2025_9": "Out",
       "rookie_year": "2024"
     },
-    "news_updated": 1797345655711,
+    "news_updated": 1797392407387,
     "number": 7,
     "oddsjam_id": "A45A1C03F17B",
     "opta_id": null,
@@ -1809,7 +1809,7 @@
       "genius_id": "1463727",
       "rookie_year": "2024"
     },
-    "news_updated": 1797228007690,
+    "news_updated": 1797405307378,
     "number": 24,
     "oddsjam_id": "F443223E322F",
     "opta_id": null,
@@ -1921,10 +1921,10 @@
     "hashtag": "#theojohnson-NFL-NYG-84",
     "height": "78",
     "high_school": "Holy Names (CAN)",
-    "injury_body_part": "Coach's Decision",
+    "injury_body_part": null,
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": "Out",
+    "injury_status": null,
     "kalshi_id": "fd07038e-a82f-4536-bc2e-d3a1fd35044f",
     "last_name": "Johnson",
     "metadata": {
@@ -2093,7 +2093,7 @@
     "birth_state": null,
     "college": "Virginia",
     "competitions": [],
-    "depth_chart_order": 7,
+    "depth_chart_order": 6,
     "depth_chart_position": null,
     "espn_id": null,
     "fantasy_data_id": 25103,
@@ -2423,7 +2423,7 @@
       "genius_id": "1463733",
       "rookie_year": "2024"
     },
-    "news_updated": 1797344156964,
+    "news_updated": 1797388506155,
     "number": 11,
     "oddsjam_id": "63B7DC65FD9D",
     "opta_id": null,
@@ -2545,7 +2545,7 @@
       "genius_id": "1463902",
       "rookie_year": "2024"
     },
-    "news_updated": 1796699118689,
+    "news_updated": 1797393906793,
     "number": 14,
     "oddsjam_id": "9568B303BB99",
     "opta_id": null,
@@ -3027,7 +3027,7 @@
     "injury_body_part": "Knee - MCL",
     "injury_notes": "Sprain",
     "injury_start_date": null,
-    "injury_status": "Out",
+    "injury_status": "Doubtful",
     "kalshi_id": "d06b5851-d24a-43f5-abf1-145bba0c1274",
     "last_name": "Vidal",
     "metadata": {
@@ -3035,7 +3035,7 @@
       "genius_id": "1464108",
       "rookie_year": "2024"
     },
-    "news_updated": 1797286850271,
+    "news_updated": 1797384305823,
     "number": 28,
     "oddsjam_id": "0AC65EBD1FE6",
     "opta_id": null,
@@ -3269,10 +3269,10 @@
     "hashtag": "#sionevaki-NFL-DET-33",
     "height": "71",
     "high_school": "Liberty (CA)",
-    "injury_body_part": "Ribs",
+    "injury_body_part": "Concussion",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": "Out",
+    "injury_status": "Questionable",
     "kalshi_id": "db45e1d6-7e47-476c-9df5-050097003868",
     "last_name": "Vaki",
     "metadata": {
@@ -3402,7 +3402,7 @@
       "genius_id": "1464142",
       "rookie_year": "2024"
     },
-    "news_updated": 1797343256932,
+    "news_updated": 1797381605490,
     "number": 39,
     "oddsjam_id": "2E10774CEDB0",
     "opta_id": null,
@@ -3647,7 +3647,7 @@
       "rookie_year": "2025",
       "source_id": "1e173390-8f52-11ec-9f33-1965c9c46e44"
     },
-    "news_updated": 1796683553335,
+    "news_updated": 1797399006720,
     "number": 30,
     "oddsjam_id": "59DF1A1A66B10EAC",
     "opta_id": null,
@@ -4508,7 +4508,7 @@
     "injury_body_part": "Ankle",
     "injury_notes": "Soreness",
     "injury_start_date": null,
-    "injury_status": "Out",
+    "injury_status": "Doubtful",
     "kalshi_id": "2776accc-9142-4fe0-8074-733b0a48c463",
     "last_name": "Gordon II",
     "metadata": {
@@ -4889,7 +4889,7 @@
       "rookie_year": "2025",
       "source_id": "3992e590-8f40-11ec-9f33-1965c9c46e44"
     },
-    "news_updated": 1797027046318,
+    "news_updated": 1797390306197,
     "number": 26,
     "oddsjam_id": "31DA4D7ACB326276",
     "opta_id": null,
@@ -5116,7 +5116,7 @@
     "birth_state": null,
     "college": "Ole Miss",
     "competitions": [],
-    "depth_chart_order": 6,
+    "depth_chart_order": 7,
     "depth_chart_position": "RWR",
     "espn_id": null,
     "fantasy_data_id": 25925,
@@ -5132,7 +5132,7 @@
     "injury_body_part": "Back",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": "Out",
+    "injury_status": "Questionable",
     "kalshi_id": "f5fc399d-75c6-470a-a187-0a4a11357c37",
     "last_name": "Harris",
     "metadata": {
@@ -5141,7 +5141,7 @@
       "rookie_year": "2025",
       "source_id": "7a751562-a506-4844-813c-c399196e02d9"
     },
-    "news_updated": 1797289249900,
+    "news_updated": 1797385806225,
     "number": 9,
     "oddsjam_id": "1654C3CD86BF1746",
     "opta_id": null,
@@ -5194,7 +5194,7 @@
     "injury_body_part": "Concussion",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": "Out",
+    "injury_status": "Questionable",
     "kalshi_id": "a429294e-3cc6-4d3c-a017-616af6ef5ed3",
     "last_name": "Judkins",
     "metadata": {
@@ -5328,7 +5328,7 @@
       "rookie_year": "2025",
       "source_id": "1b06fda0-8a81-11ec-9b75-81689e0737c4"
     },
-    "news_updated": 1797019845813,
+    "news_updated": 1797366004740,
     "number": 84,
     "oddsjam_id": "FF9DCBB08A70EF89",
     "opta_id": null,
@@ -5700,7 +5700,7 @@
       "rookie_year": "2025",
       "source_id": "792d3cd0-8f56-11ec-9f33-1965c9c46e44"
     },
-    "news_updated": 1797261611182,
+    "news_updated": 1797390005875,
     "number": 2,
     "oddsjam_id": "68B73F2163030874",
     "opta_id": null,
@@ -5762,7 +5762,7 @@
       "rookie_year": "2025",
       "source_id": "2fcac8b2-522e-4da1-8f8a-e2d14333f7ab"
     },
-    "news_updated": 1797357356914,
+    "news_updated": 1797368404866,
     "number": 32,
     "oddsjam_id": "E55F1CC467FCBE9A",
     "opta_id": null,
@@ -5827,7 +5827,7 @@
       "rookie_year": "2025",
       "source_id": "51976030-ad40-11ec-85f7-a1aefd14d6ea"
     },
-    "news_updated": 1796939718644,
+    "news_updated": 1797381005606,
     "number": 12,
     "oddsjam_id": "B43C4682D696347F",
     "opta_id": null,
@@ -5889,7 +5889,7 @@
       "rookie_year": "2025",
       "source_id": "668de070-8e98-11ec-8d02-85ead82574a9"
     },
-    "news_updated": 1796783438194,
+    "news_updated": 1797392106447,
     "number": 23,
     "oddsjam_id": "77FB65540988D702",
     "opta_id": null,
@@ -6617,10 +6617,10 @@
     "hashtag": "#dariuscooper-NFL-PHI-80",
     "height": "71",
     "high_school": "Hazelwood West (MO)",
-    "injury_body_part": null,
+    "injury_body_part": "Knee",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": null,
+    "injury_status": "Questionable",
     "kalshi_id": "9de4e4b6-ab85-4466-896b-434ba01ac933",
     "last_name": "Cooper",
     "metadata": {
@@ -6628,7 +6628,7 @@
       "genius_id": "1504226",
       "rookie_year": "2025"
     },
-    "news_updated": 1797306652827,
+    "news_updated": 1797394807669,
     "number": 80,
     "oddsjam_id": "29A3329D94F52AA5",
     "opta_id": null,
@@ -6805,7 +6805,7 @@
     "injury_body_part": "Back",
     "injury_notes": "Spasms",
     "injury_start_date": null,
-    "injury_status": "Out",
+    "injury_status": "Questionable",
     "kalshi_id": "7a79ca3f-0440-4678-b60b-faa48aac5976",
     "last_name": "Beck",
     "metadata": {
@@ -6876,7 +6876,7 @@
       "rookie_year": "2026",
       "source_id": "e14eaaf0-8e80-11ec-8d02-85ead82574a9"
     },
-    "news_updated": 1797341756850,
+    "news_updated": 1797394206113,
     "number": 17,
     "oddsjam_id": null,
     "opta_id": null,
@@ -6926,10 +6926,10 @@
     "hashtag": "#tysimpson-NFL-LAR-15",
     "height": "74",
     "high_school": "Westview (TN)",
-    "injury_body_part": "Coach's Decision",
+    "injury_body_part": null,
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": "Out",
+    "injury_status": null,
     "kalshi_id": "36569bf4-a49d-489e-8cae-947991b87a63",
     "last_name": "Simpson",
     "metadata": {
@@ -7434,7 +7434,7 @@
       "rookie_year": "2026",
       "source_id": "303e7840-8524-11ec-a04c-517659d186b2"
     },
-    "news_updated": 1797209105461,
+    "news_updated": 1797387606056,
     "number": 32,
     "oddsjam_id": null,
     "opta_id": null,
@@ -7484,10 +7484,10 @@
     "hashtag": "#drewallar-NFL-PIT-16",
     "height": "77",
     "high_school": "Medina (OH)",
-    "injury_body_part": "Coach's Decision",
+    "injury_body_part": null,
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": "Out",
+    "injury_status": null,
     "kalshi_id": "311de6fd-7226-4ec6-9df5-405da85c7d29",
     "last_name": "Allar",
     "metadata": {
@@ -7620,7 +7620,7 @@
       "rookie_year": "2026",
       "source_id": "9c697f40-9ea7-11ed-b23c-b1b7c283bdf7"
     },
-    "news_updated": 1797221107194,
+    "news_updated": 1797389705713,
     "number": 9,
     "oddsjam_id": null,
     "opta_id": null,
@@ -7744,7 +7744,7 @@
       "rookie_year": "2026",
       "source_id": "4620b030-9dcc-11ed-9ec1-d7898d8b70ab"
     },
-    "news_updated": 1797217504991,
+    "news_updated": 1797408307552,
     "number": 1,
     "oddsjam_id": null,
     "opta_id": null,
@@ -7797,7 +7797,7 @@
     "injury_body_part": "Knee - Meniscus",
     "injury_notes": "Surgery",
     "injury_start_date": null,
-    "injury_status": "Out",
+    "injury_status": "Questionable",
     "kalshi_id": "3ea59880-f307-468c-83e7-e0aed35cdca8",
     "last_name": "Williams",
     "metadata": {
@@ -8153,7 +8153,7 @@
     "birth_state": null,
     "college": "Oregon",
     "competitions": [],
-    "depth_chart_order": 7,
+    "depth_chart_order": 8,
     "depth_chart_position": "RWR",
     "espn_id": null,
     "fantasy_data_id": 26952,
@@ -8166,10 +8166,10 @@
     "hashtag": "#malikbenson-NFL-LV-19",
     "height": "73",
     "high_school": "Lansing (KS)",
-    "injury_body_part": "Coach's Decision",
+    "injury_body_part": null,
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": "Out",
+    "injury_status": null,
     "kalshi_id": "89c1b1e2-ed1f-4057-8707-120ba2bdeff0",
     "last_name": "Benson",
     "metadata": {
@@ -8417,7 +8417,7 @@
     "injury_body_part": "Concussion",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": "Out",
+    "injury_status": "Questionable",
     "kalshi_id": "45762cf9-a151-40f2-9743-cac3fc9ee8d2",
     "last_name": "Boston",
     "metadata": {
@@ -8797,7 +8797,7 @@
       "rookie_year": "2026",
       "source_id": "f0f9f984-0feb-4e43-9881-f075ca2b64e4"
     },
-    "news_updated": 1797350156248,
+    "news_updated": 1797379506424,
     "number": 7,
     "oddsjam_id": null,
     "opta_id": null,
@@ -8847,10 +8847,10 @@
     "hashtag": "#roberthenryjr-NFL-WAS-34",
     "height": "69",
     "high_school": "Lumberton (MS)",
-    "injury_body_part": "Coach's Decision",
+    "injury_body_part": null,
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": "Out",
+    "injury_status": null,
     "kalshi_id": "d12853a4-5a89-4446-a7f1-a2c21c72349d",
     "last_name": "Henry Jr.",
     "metadata": {
@@ -8974,7 +8974,7 @@
     "injury_body_part": "Hamstring",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": "Out",
+    "injury_status": "Questionable",
     "kalshi_id": "8a2c8877-c469-4f0e-a38b-5b7dc0ac63a7",
     "last_name": "McGowan",
     "metadata": {
@@ -9775,7 +9775,7 @@
       "genius_id": "839324",
       "rookie_year": "2014"
     },
-    "news_updated": 1797342057132,
+    "news_updated": 1797381905601,
     "number": 9,
     "oddsjam_id": "BCEE2FFFE33F",
     "opta_id": null,
@@ -9959,7 +9959,7 @@
       "injury_override_regular_2025_4": "Out",
       "rookie_year": "2014"
     },
-    "news_updated": 1797297350938,
+    "news_updated": 1797380106316,
     "number": 5,
     "oddsjam_id": "4CE26B1D3BB5",
     "opta_id": null,
@@ -10142,7 +10142,7 @@
       "genius_id": "835658",
       "rookie_year": "2015"
     },
-    "news_updated": 1797006925392,
+    "news_updated": 1797382205321,
     "number": 20,
     "oddsjam_id": "B964FDE5FB53",
     "opta_id": null,
@@ -10256,7 +10256,7 @@
     "injury_body_part": "Knee",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": "Out",
+    "injury_status": "Questionable",
     "kalshi_id": "6b02f7ee-f1c9-4132-8b53-d0d443f903c6",
     "last_name": "Waller",
     "metadata": {
@@ -10436,10 +10436,10 @@
     "hashtag": "#carsonwentz-NFL-MIN-11",
     "height": "77",
     "high_school": "Century (ND)",
-    "injury_body_part": "Coach's Decision",
+    "injury_body_part": null,
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": "Out",
+    "injury_status": null,
     "kalshi_id": "09f75b72-af73-4e41-beb6-b1764c25892a",
     "last_name": "Wentz",
     "metadata": {
@@ -10691,7 +10691,7 @@
       "genius_id": "941271",
       "rookie_year": "2016"
     },
-    "news_updated": 1797213905757,
+    "news_updated": 1797363903126,
     "number": 11,
     "oddsjam_id": "9FF3592DDC0A",
     "opta_id": null,
@@ -11247,7 +11247,7 @@
       "genius_id": "998622",
       "rookie_year": "2017"
     },
-    "news_updated": 1797286550907,
+    "news_updated": 1797384305822,
     "number": 83,
     "oddsjam_id": "E74BC49C17EA",
     "opta_id": null,
@@ -11421,9 +11421,9 @@
     "height": "73",
     "high_school": "Middletown (DE)",
     "injury_body_part": "Shoulder",
-    "injury_notes": null,
+    "injury_notes": "Soreness",
     "injury_start_date": null,
-    "injury_status": "Out",
+    "injury_status": "Questionable",
     "kalshi_id": "3bc1e669-b072-48a2-a201-527c5b6ce47d",
     "last_name": "Godwin Jr.",
     "metadata": {
@@ -11433,7 +11433,7 @@
       "injury_override_regular_2025_9": "Out",
       "rookie_year": "2017"
     },
-    "news_updated": 1797314754054,
+    "news_updated": 1797403807241,
     "number": 14,
     "oddsjam_id": "A6A6245E3719",
     "opta_id": null,
@@ -12036,10 +12036,10 @@
     "hashtag": "#harrisonbutker-NFL-KC-7",
     "height": "76",
     "high_school": "Westminster (GA)",
-    "injury_body_part": "Coach's Decision",
+    "injury_body_part": null,
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": "Out",
+    "injury_status": null,
     "kalshi_id": "805ed49c-74df-4193-94f8-4fad87f9fb0c",
     "last_name": "Butker",
     "metadata": {
@@ -12233,7 +12233,7 @@
       "injury_override_regular_2026_6": "Out",
       "rookie_year": "2018"
     },
-    "news_updated": 1797288650047,
+    "news_updated": 1797385805747,
     "number": 8,
     "oddsjam_id": "1C18E878DAB7",
     "opta_id": null,
@@ -12416,7 +12416,7 @@
       "genius_id": "1014922",
       "rookie_year": "2018"
     },
-    "news_updated": 1797209105448,
+    "news_updated": 1797387906077,
     "number": 0,
     "oddsjam_id": "97685B564C58",
     "opta_id": null,
@@ -12782,7 +12782,7 @@
       "genius_id": "1013950",
       "rookie_year": "2018"
     },
-    "news_updated": 1797218405875,
+    "news_updated": 1797369603559,
     "number": 89,
     "oddsjam_id": "233348EDE4B7",
     "opta_id": null,
@@ -12835,7 +12835,7 @@
     "injury_body_part": "Shoulder",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": "Out",
+    "injury_status": "Questionable",
     "kalshi_id": "1aaf46a0-9e6b-4acb-b1af-83853e8df16c",
     "last_name": "Goedert",
     "metadata": {
@@ -12843,7 +12843,7 @@
       "genius_id": "1068264",
       "rookie_year": "2018"
     },
-    "news_updated": 1797028546364,
+    "news_updated": 1797406507441,
     "number": 88,
     "oddsjam_id": "C468CC413EE8",
     "opta_id": null,
@@ -12904,7 +12904,7 @@
       "genius_id": "1009133",
       "rookie_year": "2018"
     },
-    "news_updated": 1797217206946,
+    "news_updated": 1797369903639,
     "number": 14,
     "oddsjam_id": "8EC2956310D2",
     "opta_id": null,
@@ -12965,7 +12965,7 @@
       "genius_id": "1006960",
       "rookie_year": "2019"
     },
-    "news_updated": 1796997625672,
+    "news_updated": 1797407407547,
     "number": 87,
     "oddsjam_id": "B33E7A0D7428",
     "opta_id": null,
@@ -13087,7 +13087,7 @@
       "genius_id": "1013859",
       "rookie_year": "2019"
     },
-    "news_updated": 1796702419109,
+    "news_updated": 1797384905803,
     "number": 1,
     "oddsjam_id": "4E6A6983DF4F",
     "opta_id": null,
@@ -13273,7 +13273,7 @@
       "injury_override_regular_2024_3": "Out",
       "rookie_year": "2019"
     },
-    "news_updated": 1796974523290,
+    "news_updated": 1797374104110,
     "number": 1,
     "oddsjam_id": "828EC99117A1",
     "opta_id": null,
@@ -13395,7 +13395,7 @@
       "genius_id": "1013413",
       "rookie_year": "2019"
     },
-    "news_updated": 1797297950956,
+    "news_updated": 1797380106327,
     "number": 19,
     "oddsjam_id": "273E9A5C74E8",
     "opta_id": null,
@@ -14009,7 +14009,7 @@
       "genius_id": "1014783",
       "rookie_year": "2019"
     },
-    "news_updated": 1792165539699,
+    "news_updated": 1797382805236,
     "number": 11,
     "oddsjam_id": "64C58E059552",
     "opta_id": null,
@@ -14490,10 +14490,10 @@
     "hashtag": "#dandreswift-NFL-CHI-4",
     "height": "68",
     "high_school": "St. Joseph's Prep (PA)",
-    "injury_body_part": "Knee",
+    "injury_body_part": null,
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": "Out",
+    "injury_status": null,
     "kalshi_id": "78339ba2-4d02-46e2-84d2-e2fe6a6325b0",
     "last_name": "Swift",
     "metadata": {
@@ -14501,7 +14501,7 @@
       "genius_id": "1014522",
       "rookie_year": "2020"
     },
-    "news_updated": 1797180600930,
+    "news_updated": 1797394207995,
     "number": 4,
     "oddsjam_id": "8FC377188DC7",
     "opta_id": null,
@@ -15178,7 +15178,7 @@
       "injury_override_regular_2026_3": "Out",
       "rookie_year": "2020"
     },
-    "news_updated": 1797340856726,
+    "news_updated": 1797388207061,
     "number": 13,
     "oddsjam_id": "F8EB1DB18219",
     "opta_id": null,
@@ -15486,7 +15486,7 @@
       "genius_id": "1014929",
       "rookie_year": "2021"
     },
-    "news_updated": 1797220506913,
+    "news_updated": 1797395408006,
     "number": 6,
     "oddsjam_id": "202FEEE3D21E",
     "opta_id": null,
@@ -15608,7 +15608,7 @@
       "genius_id": "1014935",
       "rookie_year": "2021"
     },
-    "news_updated": 1797290150486,
+    "news_updated": 1797380405205,
     "number": 10,
     "oddsjam_id": "25EE7C4D87C9",
     "opta_id": null,
@@ -16089,7 +16089,7 @@
     "injury_body_part": "Illness",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": "Out",
+    "injury_status": "Questionable",
     "kalshi_id": "59583d27-3b05-4ec2-beae-a9cee7cfb52f",
     "last_name": "Bateman",
     "metadata": {
@@ -16578,10 +16578,10 @@
     "hashtag": "#jakeferguson-NFL-DAL-87",
     "height": "77",
     "high_school": "Vel Phillips Memorial (WI)",
-    "injury_body_part": "Knee",
-    "injury_notes": null,
+    "injury_body_part": "Knee - MCL",
+    "injury_notes": "Sprain",
     "injury_start_date": null,
-    "injury_status": "Out",
+    "injury_status": "Questionable",
     "kalshi_id": "1af4dd0d-ff28-446e-aa5b-d6a1185cb75b",
     "last_name": "Ferguson",
     "metadata": {
@@ -16764,7 +16764,7 @@
     "injury_body_part": "Back",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": "Out",
+    "injury_status": "Questionable",
     "kalshi_id": "916a8854-89dc-4b04-8507-25c530aee34c",
     "last_name": "Knight",
     "metadata": {
@@ -17077,7 +17077,7 @@
       "genius_id": "1080504",
       "rookie_year": "2022"
     },
-    "news_updated": 1796751336421,
+    "news_updated": 1797389105558,
     "number": 22,
     "oddsjam_id": "1E940316EDB9",
     "opta_id": null,
@@ -18119,7 +18119,7 @@
       "genius_id": "1075524",
       "rookie_year": "2022"
     },
-    "news_updated": 1797255910521,
+    "news_updated": 1797367503600,
     "number": 85,
     "oddsjam_id": "06307AE899D5",
     "opta_id": null,
@@ -18414,10 +18414,10 @@
     "hashtag": "#rashidshaheed-NFL-SEA-22",
     "height": "72",
     "high_school": "Mount Carmel (CA)",
-    "injury_body_part": null,
+    "injury_body_part": "Ankle",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": null,
+    "injury_status": "Questionable",
     "kalshi_id": "87498e80-5f75-47ed-8c37-50d83ae1badc",
     "last_name": "Shaheed",
     "metadata": {
@@ -18426,7 +18426,7 @@
       "injury_override_regular_2024_7": "IR",
       "rookie_year": "2022"
     },
-    "news_updated": 1797231007954,
+    "news_updated": 1797394208009,
     "number": 22,
     "oddsjam_id": "FA37E8B4FCFA",
     "opta_id": null,
@@ -18540,7 +18540,7 @@
     "injury_body_part": "Ankle",
     "injury_notes": "Sprain",
     "injury_start_date": null,
-    "injury_status": "Out",
+    "injury_status": "Questionable",
     "kalshi_id": "96025d7c-6dc9-4d2c-9f98-4d96bef50096",
     "last_name": "Gibbs",
     "metadata": {
@@ -19213,7 +19213,7 @@
     "injury_body_part": "Shoulder - AC Joint",
     "injury_notes": "Sprain",
     "injury_start_date": null,
-    "injury_status": "Out",
+    "injury_status": "Questionable",
     "kalshi_id": "6599a162-f520-46bf-8858-83777c92bd54",
     "last_name": "Washington",
     "metadata": {
@@ -19404,7 +19404,7 @@
       "genius_id": "1398986",
       "rookie_year": "2023"
     },
-    "news_updated": 1796735734870,
+    "news_updated": 1797389106468,
     "number": 19,
     "oddsjam_id": "8CF89A8C53F6",
     "opta_id": null,
@@ -19641,7 +19641,7 @@
     "injury_body_part": "Hip",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": "Out",
+    "injury_status": "Questionable",
     "kalshi_id": "3ac1f88b-b799-4e62-b738-da9ee569ad8a",
     "last_name": "Boutte",
     "metadata": {
@@ -20077,7 +20077,7 @@
       "genius_id": "1398596",
       "rookie_year": "2023"
     },
-    "news_updated": 1796997625686,
+    "news_updated": 1797395106146,
     "number": 3,
     "oddsjam_id": "645BE77276B1",
     "opta_id": null,
