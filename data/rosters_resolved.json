@@ -250,6 +250,16 @@
           "team": "CAR"
         },
         {
+          "active": null,
+          "fantasy_positions": null,
+          "injury_status": null,
+          "name": "9506",
+          "player_id": "9506",
+          "position": null,
+          "status": null,
+          "team": null
+        },
+        {
           "active": true,
           "fantasy_positions": [
             "DEF"
@@ -310,6 +320,16 @@
           "position": "RB",
           "status": "Active",
           "team": "LAR"
+        },
+        {
+          "active": null,
+          "fantasy_positions": null,
+          "injury_status": null,
+          "name": "9506",
+          "player_id": "9506",
+          "position": null,
+          "status": null,
+          "team": null
         }
       ],
       "co_owners": [],
@@ -357,8 +377,8 @@
         "ppts_decimal": 24,
         "ties": 0,
         "total_moves": 0,
-        "waiver_budget_used": 93,
-        "waiver_position": 12,
+        "waiver_budget_used": 193,
+        "waiver_position": 11,
         "wins": 7
       },
       "starters": [
@@ -1395,7 +1415,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 20,
-        "waiver_position": 11,
+        "waiver_position": 10,
         "wins": 4
       },
       "starters": [
@@ -1933,7 +1953,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 16,
-        "waiver_position": 6,
+        "waiver_position": 5,
         "wins": 8
       },
       "starters": [
@@ -2494,7 +2514,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 0,
-        "waiver_position": 4,
+        "waiver_position": 3,
         "wins": 9
       },
       "starters": [
@@ -3031,7 +3051,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 20,
-        "waiver_position": 8,
+        "waiver_position": 7,
         "wins": 6
       },
       "starters": [
@@ -3231,6 +3251,18 @@
     },
     {
       "all_players": [
+        {
+          "active": true,
+          "fantasy_positions": [
+            "QB"
+          ],
+          "injury_status": null,
+          "name": "Spencer Rattler",
+          "player_id": "11562",
+          "position": "QB",
+          "status": "Active",
+          "team": "NO"
+        },
         {
           "active": true,
           "fantasy_positions": [
@@ -3476,6 +3508,18 @@
         {
           "active": true,
           "fantasy_positions": [
+            "QB"
+          ],
+          "injury_status": null,
+          "name": "Spencer Rattler",
+          "player_id": "11562",
+          "position": "QB",
+          "status": "Active",
+          "team": "NO"
+        },
+        {
+          "active": true,
+          "fantasy_positions": [
             "WR"
           ],
           "injury_status": "Questionable",
@@ -3555,8 +3599,8 @@
         "ppts_decimal": 28,
         "ties": 0,
         "total_moves": 0,
-        "waiver_budget_used": 25,
-        "waiver_position": 2,
+        "waiver_budget_used": 60,
+        "waiver_position": 12,
         "wins": 9
       },
       "starters": [
@@ -4129,7 +4173,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 100,
-        "waiver_position": 10,
+        "waiver_position": 9,
         "wins": 6
       },
       "starters": [
@@ -4617,7 +4661,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 0,
-        "waiver_position": 5,
+        "waiver_position": 4,
         "wins": 6
       },
       "starters": [
@@ -5154,7 +5198,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 160,
-        "waiver_position": 3,
+        "waiver_position": 2,
         "wins": 11
       },
       "starters": [
@@ -5686,7 +5730,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 19,
-        "waiver_position": 9,
+        "waiver_position": 8,
         "wins": 4
       },
       "starters": [
@@ -6211,7 +6255,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 165,
-        "waiver_position": 7,
+        "waiver_position": 6,
         "wins": 9
       },
       "starters": [
