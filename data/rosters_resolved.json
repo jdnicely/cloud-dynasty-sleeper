@@ -194,7 +194,7 @@
           "fantasy_positions": [
             "TE"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Kyle Pitts Sr.",
           "player_id": "7553",
           "position": "TE",
@@ -444,7 +444,7 @@
           "fantasy_positions": [
             "TE"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Kyle Pitts Sr.",
           "player_id": "7553",
           "position": "TE",
@@ -611,7 +611,19 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
+          "name": "Raheim Sanders",
+          "player_id": "12472",
+          "position": "RB",
+          "status": "Active",
+          "team": "CLE"
+        },
+        {
+          "active": true,
+          "fantasy_positions": [
+            "RB"
+          ],
+          "injury_status": "Out",
           "name": "Quinshon Judkins",
           "player_id": "12512",
           "position": "RB",
@@ -743,24 +755,12 @@
           "fantasy_positions": [
             "QB"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Joe Burrow",
           "player_id": "6770",
           "position": "QB",
           "status": "Active",
           "team": "CIN"
-        },
-        {
-          "active": true,
-          "fantasy_positions": [
-            "RB"
-          ],
-          "injury_status": null,
-          "name": "J.K. Dobbins",
-          "player_id": "6806",
-          "position": "RB",
-          "status": "Active",
-          "team": "JAX"
         },
         {
           "active": true,
@@ -803,6 +803,18 @@
         {
           "active": true,
           "fantasy_positions": [
+            "RB"
+          ],
+          "injury_status": "Out",
+          "name": "Quinshon Judkins",
+          "player_id": "12512",
+          "position": "RB",
+          "status": "Active",
+          "team": "CLE"
+        },
+        {
+          "active": true,
+          "fantasy_positions": [
             "TE"
           ],
           "injury_status": "Doubtful",
@@ -827,26 +839,14 @@
         {
           "active": true,
           "fantasy_positions": [
-            "WR"
-          ],
-          "injury_status": null,
-          "name": "Jakobi Meyers",
-          "player_id": "5947",
-          "position": "WR",
-          "status": "Active",
-          "team": "JAX"
-        },
-        {
-          "active": true,
-          "fantasy_positions": [
             "RB"
           ],
-          "injury_status": null,
-          "name": "J.K. Dobbins",
-          "player_id": "6806",
+          "injury_status": "Questionable",
+          "name": "Samaje Perine",
+          "player_id": "4147",
           "position": "RB",
           "status": "Active",
-          "team": "JAX"
+          "team": "CIN"
         },
         {
           "active": true,
@@ -904,7 +904,7 @@
           "fantasy_positions": [
             "QB"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Joe Burrow",
           "player_id": "6770",
           "position": "QB",
@@ -930,9 +930,9 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": "Questionable",
-          "name": "Quinshon Judkins",
-          "player_id": "12512",
+          "injury_status": null,
+          "name": "Raheim Sanders",
+          "player_id": "12472",
           "position": "RB",
           "starter_slot": "RB",
           "status": "Active",
@@ -980,15 +980,15 @@
         {
           "active": true,
           "fantasy_positions": [
-            "RB"
+            "WR"
           ],
-          "injury_status": "Questionable",
-          "name": "Samaje Perine",
-          "player_id": "4147",
-          "position": "RB",
+          "injury_status": null,
+          "name": "Jakobi Meyers",
+          "player_id": "5947",
+          "position": "WR",
           "starter_slot": "FLEX",
           "status": "Active",
-          "team": "CIN"
+          "team": "JAX"
         },
         {
           "active": true,
@@ -1245,7 +1245,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Alvin Kamara",
           "player_id": "4035",
           "position": "RB",
@@ -1367,7 +1367,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Alvin Kamara",
           "player_id": "4035",
           "position": "RB",
@@ -1639,7 +1639,7 @@
           "fantasy_positions": [
             "TE"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Brock Bowers",
           "player_id": "11604",
           "position": "TE",
@@ -1711,7 +1711,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Zachariah Branch",
           "player_id": "13320",
           "position": "WR",
@@ -1819,7 +1819,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Jahmyr Gibbs",
           "player_id": "9221",
           "position": "RB",
@@ -1993,7 +1993,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Jahmyr Gibbs",
           "player_id": "9221",
           "position": "RB",
@@ -2071,7 +2071,7 @@
           "fantasy_positions": [
             "TE"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Brock Bowers",
           "player_id": "11604",
           "position": "TE",
@@ -2160,7 +2160,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Zachariah Branch",
           "player_id": "13320",
           "position": "WR",
@@ -2236,7 +2236,7 @@
           "fantasy_positions": [
             "TE"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Harold Fannin Jr.",
           "player_id": "12506",
           "position": "TE",
@@ -2606,7 +2606,7 @@
           "fantasy_positions": [
             "TE"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Harold Fannin Jr.",
           "player_id": "12506",
           "position": "TE",
@@ -2941,7 +2941,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Tank Dell",
           "player_id": "9502",
           "position": "WR",
@@ -3027,7 +3027,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Tank Dell",
           "player_id": "9502",
           "position": "WR",
@@ -3835,7 +3835,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "name": "Bucky Irving",
           "player_id": "11584",
           "position": "RB",
@@ -4213,7 +4213,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "name": "Bucky Irving",
           "player_id": "11584",
           "position": "RB",
@@ -5457,7 +5457,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Bhayshul Tuten",
           "player_id": "12490",
           "position": "RB",
@@ -5553,7 +5553,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Josh Jacobs",
           "player_id": "5850",
           "position": "RB",
@@ -5651,7 +5651,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Bhayshul Tuten",
           "player_id": "12490",
           "position": "RB",
@@ -5835,7 +5835,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Josh Jacobs",
           "player_id": "5850",
           "position": "RB",
@@ -6109,7 +6109,7 @@
           "fantasy_positions": [
             "QB"
           ],
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "name": "Trevor Lawrence",
           "player_id": "7523",
           "position": "QB",
@@ -6145,7 +6145,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Zay Flowers",
           "player_id": "9997",
           "position": "WR",
@@ -6282,7 +6282,7 @@
           "fantasy_positions": [
             "QB"
           ],
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "name": "Trevor Lawrence",
           "player_id": "7523",
           "position": "QB",
@@ -6360,7 +6360,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Zay Flowers",
           "player_id": "9997",
           "position": "WR",
