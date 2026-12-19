@@ -3013,18 +3013,6 @@
         {
           "active": true,
           "fantasy_positions": [
-            "TE"
-          ],
-          "injury_status": "IR",
-          "name": "Tucker Kraft",
-          "player_id": "9484",
-          "position": "TE",
-          "status": "Inactive",
-          "team": "GB"
-        },
-        {
-          "active": true,
-          "fantasy_positions": [
             "WR"
           ],
           "injury_status": null,
@@ -3054,6 +3042,18 @@
           "position": "RB",
           "status": "Inactive",
           "team": "ARI"
+        },
+        {
+          "active": true,
+          "fantasy_positions": [
+            "TE"
+          ],
+          "injury_status": "IR",
+          "name": "Tucker Kraft",
+          "player_id": "9484",
+          "position": "TE",
+          "status": "Inactive",
+          "team": "GB"
         }
       ],
       "roster_id": 6,
