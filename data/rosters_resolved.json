@@ -326,6 +326,18 @@
         {
           "active": true,
           "fantasy_positions": [
+            "RB"
+          ],
+          "injury_status": null,
+          "name": "Travis Etienne Jr.",
+          "player_id": "7543",
+          "position": "RB",
+          "status": "Active",
+          "team": "NO"
+        },
+        {
+          "active": true,
+          "fantasy_positions": [
             "TE"
           ],
           "injury_status": null,
@@ -334,18 +346,6 @@
           "position": "TE",
           "status": "Active",
           "team": "ATL"
-        },
-        {
-          "active": true,
-          "fantasy_positions": [
-            "RB"
-          ],
-          "injury_status": null,
-          "name": "Kyren Williams",
-          "player_id": "8150",
-          "position": "RB",
-          "status": "Active",
-          "team": "LAR"
         }
       ],
       "co_owners": [],
@@ -417,12 +417,12 @@
             "RB"
           ],
           "injury_status": null,
-          "name": "Travis Etienne Jr.",
-          "player_id": "7543",
+          "name": "Kyren Williams",
+          "player_id": "8150",
           "position": "RB",
           "starter_slot": "RB",
           "status": "Active",
-          "team": "NO"
+          "team": "LAR"
         },
         {
           "active": true,
