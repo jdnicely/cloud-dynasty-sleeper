@@ -1365,18 +1365,6 @@
         {
           "active": true,
           "fantasy_positions": [
-            "K"
-          ],
-          "injury_status": null,
-          "name": "Brandon Aubrey",
-          "player_id": "11533",
-          "position": "K",
-          "status": "Active",
-          "team": "DAL"
-        },
-        {
-          "active": true,
-          "fantasy_positions": [
             "WR"
           ],
           "injury_status": null,
@@ -1385,6 +1373,18 @@
           "position": "WR",
           "status": "Active",
           "team": "CAR"
+        },
+        {
+          "active": true,
+          "fantasy_positions": [
+            "K"
+          ],
+          "injury_status": null,
+          "name": "Justin Tucker",
+          "player_id": "1264",
+          "position": "K",
+          "status": "Active",
+          "team": "KC"
         },
         {
           "active": true,
@@ -1571,12 +1571,12 @@
             "K"
           ],
           "injury_status": null,
-          "name": "Justin Tucker",
-          "player_id": "1264",
+          "name": "Brandon Aubrey",
+          "player_id": "11533",
           "position": "K",
           "starter_slot": "K",
           "status": "Active",
-          "team": "KC"
+          "team": "DAL"
         },
         {
           "active": true,
