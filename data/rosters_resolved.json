@@ -683,11 +683,11 @@
           "fantasy_positions": [
             "K"
           ],
-          "injury_status": null,
+          "injury_status": "IR",
           "name": "Drew Stevens",
           "player_id": "13968",
           "position": "K",
-          "status": "Active",
+          "status": "Inactive",
           "team": "WAS"
         },
         {
@@ -755,7 +755,7 @@
           "fantasy_positions": [
             "QB"
           ],
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "name": "Mason Rudolph",
           "player_id": "4972",
           "position": "QB",
@@ -1019,7 +1019,7 @@
           "fantasy_positions": [
             "QB"
           ],
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "name": "Mason Rudolph",
           "player_id": "4972",
           "position": "QB",
@@ -1032,12 +1032,12 @@
           "fantasy_positions": [
             "K"
           ],
-          "injury_status": null,
+          "injury_status": "IR",
           "name": "Drew Stevens",
           "player_id": "13968",
           "position": "K",
           "starter_slot": "K",
-          "status": "Active",
+          "status": "Inactive",
           "team": "WAS"
         },
         {
@@ -2320,7 +2320,7 @@
           "fantasy_positions": [
             "TE"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Eli Stowers",
           "player_id": "13349",
           "position": "TE",
@@ -2428,7 +2428,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "DeMario Douglas",
           "player_id": "9501",
           "position": "WR",
@@ -2604,7 +2604,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "DeMario Douglas",
           "player_id": "9501",
           "position": "WR",
@@ -2733,7 +2733,7 @@
           "fantasy_positions": [
             "TE"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Eli Stowers",
           "player_id": "13349",
           "position": "TE",
@@ -2977,7 +2977,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Tank Dell",
           "player_id": "9502",
           "position": "WR",
@@ -3063,7 +3063,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Tank Dell",
           "player_id": "9502",
           "position": "WR",
