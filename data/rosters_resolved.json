@@ -1397,18 +1397,6 @@
           "position": "RB",
           "status": "Active",
           "team": "NO"
-        },
-        {
-          "active": true,
-          "fantasy_positions": [
-            "WR"
-          ],
-          "injury_status": null,
-          "name": "Parker Washington",
-          "player_id": "9487",
-          "position": "WR",
-          "status": "Active",
-          "team": "JAX"
         }
       ],
       "co_owners": [],
@@ -1553,15 +1541,17 @@
           "team": "PHI"
         },
         {
-          "active": null,
-          "fantasy_positions": null,
+          "active": true,
+          "fantasy_positions": [
+            "WR"
+          ],
           "injury_status": null,
-          "name": "EMPTY",
-          "player_id": "0",
-          "position": null,
+          "name": "Parker Washington",
+          "player_id": "9487",
+          "position": "WR",
           "starter_slot": "SUPER_FLEX",
-          "status": null,
-          "team": null
+          "status": "Active",
+          "team": "JAX"
         },
         {
           "active": true,
@@ -3023,30 +3013,6 @@
         {
           "active": true,
           "fantasy_positions": [
-            "WR"
-          ],
-          "injury_status": null,
-          "name": "Emeka Egbuka",
-          "player_id": "12514",
-          "position": "WR",
-          "status": "Active",
-          "team": "TB"
-        },
-        {
-          "active": true,
-          "fantasy_positions": [
-            "RB"
-          ],
-          "injury_status": null,
-          "name": "Kyle Monangai",
-          "player_id": "12534",
-          "position": "RB",
-          "status": "Active",
-          "team": "CHI"
-        },
-        {
-          "active": true,
-          "fantasy_positions": [
             "TE"
           ],
           "injury_status": null,
@@ -3071,12 +3037,36 @@
         {
           "active": true,
           "fantasy_positions": [
+            "RB"
+          ],
+          "injury_status": "Questionable",
+          "name": "Chase Brown",
+          "player_id": "9224",
+          "position": "RB",
+          "status": "Active",
+          "team": "CIN"
+        },
+        {
+          "active": true,
+          "fantasy_positions": [
             "WR"
           ],
           "injury_status": "Questionable",
           "name": "Tank Dell",
           "player_id": "9502",
           "position": "WR",
+          "status": "Active",
+          "team": "HOU"
+        },
+        {
+          "active": true,
+          "fantasy_positions": [
+            "QB"
+          ],
+          "injury_status": null,
+          "name": "C.J. Stroud",
+          "player_id": "9758",
+          "position": "QB",
           "status": "Active",
           "team": "HOU"
         }
@@ -3137,12 +3127,12 @@
             "QB"
           ],
           "injury_status": null,
-          "name": "C.J. Stroud",
-          "player_id": "9758",
+          "name": "Bo Nix",
+          "player_id": "11563",
           "position": "QB",
           "starter_slot": "QB",
           "status": "Active",
-          "team": "HOU"
+          "team": "DEN"
         },
         {
           "active": true,
@@ -3212,15 +3202,15 @@
         {
           "active": true,
           "fantasy_positions": [
-            "RB"
+            "WR"
           ],
-          "injury_status": "Questionable",
-          "name": "Chase Brown",
-          "player_id": "9224",
-          "position": "RB",
+          "injury_status": null,
+          "name": "Elic Ayomanor",
+          "player_id": "12499",
+          "position": "WR",
           "starter_slot": "FLEX",
           "status": "Active",
-          "team": "CIN"
+          "team": "TEN"
         },
         {
           "active": true,
@@ -3228,12 +3218,12 @@
             "QB"
           ],
           "injury_status": null,
-          "name": "Bo Nix",
-          "player_id": "11563",
+          "name": "Shedeur Sanders",
+          "player_id": "12524",
           "position": "QB",
           "starter_slot": "SUPER_FLEX",
           "status": "Active",
-          "team": "DEN"
+          "team": "CLE"
         },
         {
           "active": true,
@@ -3281,23 +3271,23 @@
             "WR"
           ],
           "injury_status": null,
-          "name": "Elic Ayomanor",
-          "player_id": "12499",
+          "name": "Emeka Egbuka",
+          "player_id": "12514",
           "position": "WR",
           "status": "Active",
-          "team": "TEN"
+          "team": "TB"
         },
         {
           "active": true,
           "fantasy_positions": [
-            "QB"
+            "RB"
           ],
           "injury_status": null,
-          "name": "Shedeur Sanders",
-          "player_id": "12524",
-          "position": "QB",
+          "name": "Kyle Monangai",
+          "player_id": "12534",
+          "position": "RB",
           "status": "Active",
-          "team": "CLE"
+          "team": "CHI"
         },
         {
           "active": true,
@@ -5173,6 +5163,18 @@
             "RB"
           ],
           "injury_status": "Out",
+          "name": "Kimani Vidal",
+          "player_id": "11647",
+          "position": "RB",
+          "status": "Active",
+          "team": "LAC"
+        },
+        {
+          "active": true,
+          "fantasy_positions": [
+            "RB"
+          ],
+          "injury_status": "Out",
           "name": "Ollie Gordon II",
           "player_id": "12495",
           "position": "RB",
@@ -5185,23 +5187,11 @@
             "QB"
           ],
           "injury_status": null,
-          "name": "Dak Prescott",
-          "player_id": "3294",
+          "name": "Baker Mayfield",
+          "player_id": "4892",
           "position": "QB",
           "status": "Active",
-          "team": "DAL"
-        },
-        {
-          "active": true,
-          "fantasy_positions": [
-            "RB"
-          ],
-          "injury_status": null,
-          "name": "Tank Bigsby",
-          "player_id": "9225",
-          "position": "RB",
-          "status": "Active",
-          "team": "PHI"
+          "team": "TB"
         },
         {
           "active": true,
@@ -5239,14 +5229,14 @@
         {
           "active": true,
           "fantasy_positions": [
-            "WR"
+            "RB"
           ],
-          "injury_status": "IR",
-          "name": "De'Zhaun Stribling",
-          "player_id": "13417",
-          "position": "WR",
-          "status": "Inactive",
-          "team": "SF"
+          "injury_status": "Out",
+          "name": "Saquon Barkley",
+          "player_id": "4866",
+          "position": "RB",
+          "status": "Active",
+          "team": "PHI"
         },
         {
           "active": true,
@@ -5296,9 +5286,9 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": "Out",
-          "name": "Saquon Barkley",
-          "player_id": "4866",
+          "injury_status": null,
+          "name": "Tank Bigsby",
+          "player_id": "9225",
           "position": "RB",
           "starter_slot": "RB",
           "status": "Active",
@@ -5375,12 +5365,12 @@
             "QB"
           ],
           "injury_status": null,
-          "name": "Baker Mayfield",
-          "player_id": "4892",
+          "name": "Dak Prescott",
+          "player_id": "3294",
           "position": "QB",
           "starter_slot": "SUPER_FLEX",
           "status": "Active",
-          "team": "TB"
+          "team": "DAL"
         },
         {
           "active": true,
@@ -5427,18 +5417,6 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": "Out",
-          "name": "Kimani Vidal",
-          "player_id": "11647",
-          "position": "RB",
-          "status": "Active",
-          "team": "LAC"
-        },
-        {
-          "active": true,
-          "fantasy_positions": [
-            "RB"
-          ],
           "injury_status": null,
           "name": "Woody Marks",
           "player_id": "12474",
@@ -5469,6 +5447,18 @@
           "position": "WR",
           "status": "Active",
           "team": "PIT"
+        },
+        {
+          "active": true,
+          "fantasy_positions": [
+            "WR"
+          ],
+          "injury_status": "IR",
+          "name": "De'Zhaun Stribling",
+          "player_id": "13417",
+          "position": "WR",
+          "status": "Inactive",
+          "team": "SF"
         }
       ]
     },
