@@ -394,7 +394,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 193,
-        "waiver_position": 11,
+        "waiver_position": 9,
         "wins": 7
       },
       "starters": [
@@ -1110,6 +1110,18 @@
         {
           "active": true,
           "fantasy_positions": [
+            "QB"
+          ],
+          "injury_status": "Questionable",
+          "name": "Tommy DeVito",
+          "player_id": "11292",
+          "position": "QB",
+          "status": "Active",
+          "team": "NE"
+        },
+        {
+          "active": true,
+          "fantasy_positions": [
             "K"
           ],
           "injury_status": null,
@@ -1365,6 +1377,18 @@
         {
           "active": true,
           "fantasy_positions": [
+            "QB"
+          ],
+          "injury_status": "Questionable",
+          "name": "Tommy DeVito",
+          "player_id": "11292",
+          "position": "QB",
+          "status": "Active",
+          "team": "NE"
+        },
+        {
+          "active": true,
+          "fantasy_positions": [
             "WR"
           ],
           "injury_status": null,
@@ -1444,8 +1468,8 @@
         "ppts_decimal": 78,
         "ties": 0,
         "total_moves": 0,
-        "waiver_budget_used": 20,
-        "waiver_position": 10,
+        "waiver_budget_used": 121,
+        "waiver_position": 11,
         "wins": 4
       },
       "starters": [
@@ -1995,7 +2019,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 16,
-        "waiver_position": 5,
+        "waiver_position": 4,
         "wins": 8
       },
       "starters": [
@@ -2556,7 +2580,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 0,
-        "waiver_position": 3,
+        "waiver_position": 2,
         "wins": 9
       },
       "starters": [
@@ -3117,7 +3141,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 20,
-        "waiver_position": 7,
+        "waiver_position": 6,
         "wins": 6
       },
       "starters": [
@@ -3666,7 +3690,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 60,
-        "waiver_position": 12,
+        "waiver_position": 10,
         "wins": 9
       },
       "starters": [
@@ -4239,7 +4263,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 100,
-        "waiver_position": 9,
+        "waiver_position": 8,
         "wins": 6
       },
       "starters": [
@@ -4727,7 +4751,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 0,
-        "waiver_position": 4,
+        "waiver_position": 3,
         "wins": 6
       },
       "starters": [
@@ -4906,6 +4930,18 @@
         {
           "active": true,
           "fantasy_positions": [
+            "RB"
+          ],
+          "injury_status": null,
+          "name": "Emanuel Wilson",
+          "player_id": "11435",
+          "position": "RB",
+          "status": "Active",
+          "team": "SEA"
+        },
+        {
+          "active": true,
+          "fantasy_positions": [
             "K"
           ],
           "injury_status": null,
@@ -4926,18 +4962,6 @@
           "position": "WR",
           "status": "Active",
           "team": "JAX"
-        },
-        {
-          "active": true,
-          "fantasy_positions": [
-            "RB"
-          ],
-          "injury_status": "Questionable",
-          "name": "Kimani Vidal",
-          "player_id": "11647",
-          "position": "RB",
-          "status": "Active",
-          "team": "LAC"
         },
         {
           "active": true,
@@ -5162,12 +5186,12 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": "Questionable",
-          "name": "Kimani Vidal",
-          "player_id": "11647",
+          "injury_status": null,
+          "name": "Emanuel Wilson",
+          "player_id": "11435",
           "position": "RB",
           "status": "Active",
-          "team": "LAC"
+          "team": "SEA"
         },
         {
           "active": true,
@@ -5263,8 +5287,8 @@
         "ppts_decimal": 24,
         "ties": 0,
         "total_moves": 0,
-        "waiver_budget_used": 160,
-        "waiver_position": 2,
+        "waiver_budget_used": 181,
+        "waiver_position": 12,
         "wins": 11
       },
       "starters": [
@@ -5796,7 +5820,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 19,
-        "waiver_position": 8,
+        "waiver_position": 7,
         "wins": 4
       },
       "starters": [
@@ -6321,7 +6345,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 165,
-        "waiver_position": 6,
+        "waiver_position": 5,
         "wins": 9
       },
       "starters": [
