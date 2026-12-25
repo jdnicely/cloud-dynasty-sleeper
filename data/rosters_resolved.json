@@ -5699,12 +5699,12 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": "Questionable",
-          "name": "Bhayshul Tuten",
-          "player_id": "12490",
+          "injury_status": null,
+          "name": "Cam Skattebo",
+          "player_id": "12481",
           "position": "RB",
           "status": "Active",
-          "team": "JAX"
+          "team": "NYG"
         },
         {
           "active": true,
@@ -5818,13 +5818,13 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": null,
-          "name": "Cam Skattebo",
-          "player_id": "12481",
+          "injury_status": "Questionable",
+          "name": "Bhayshul Tuten",
+          "player_id": "12490",
           "position": "RB",
           "starter_slot": "RB",
           "status": "Active",
-          "team": "NYG"
+          "team": "JAX"
         },
         {
           "active": true,
