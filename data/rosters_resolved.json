@@ -302,14 +302,14 @@
         {
           "active": true,
           "fantasy_positions": [
-            "RB"
+            "WR"
           ],
-          "injury_status": null,
-          "name": "Emmett Johnson",
-          "player_id": "13337",
-          "position": "RB",
+          "injury_status": "Out",
+          "name": "Carnell Tate",
+          "player_id": "13279",
+          "position": "WR",
           "status": "Active",
-          "team": "KC"
+          "team": "TEN"
         },
         {
           "active": true,
@@ -455,13 +455,13 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Out",
-          "name": "Carnell Tate",
-          "player_id": "13279",
+          "injury_status": null,
+          "name": "Harrison Wallace III",
+          "player_id": "13670",
           "position": "WR",
           "starter_slot": "WR",
           "status": "Active",
-          "team": "TEN"
+          "team": "ARI"
         },
         {
           "active": true,
@@ -581,14 +581,14 @@
         {
           "active": true,
           "fantasy_positions": [
-            "WR"
+            "RB"
           ],
           "injury_status": null,
-          "name": "Harrison Wallace III",
-          "player_id": "13670",
-          "position": "WR",
+          "name": "Emmett Johnson",
+          "player_id": "13337",
+          "position": "RB",
           "status": "Active",
-          "team": "ARI"
+          "team": "KC"
         }
       ]
     },
