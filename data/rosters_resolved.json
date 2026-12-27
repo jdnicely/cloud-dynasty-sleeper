@@ -1233,7 +1233,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Out",
+          "injury_status": "IR",
           "name": "Camden Brown",
           "player_id": "13726",
           "position": "WR",
@@ -1251,18 +1251,6 @@
           "position": "WR",
           "status": "Active",
           "team": "SF"
-        },
-        {
-          "active": true,
-          "fantasy_positions": [
-            "RB"
-          ],
-          "injury_status": null,
-          "name": "Ameer Abdullah",
-          "player_id": "2359",
-          "position": "RB",
-          "status": "Active",
-          "team": "JAX"
         },
         {
           "active": true,
@@ -1339,6 +1327,18 @@
         {
           "active": true,
           "fantasy_positions": [
+            "RB"
+          ],
+          "injury_status": null,
+          "name": "Brian Robinson Jr.",
+          "player_id": "8154",
+          "position": "RB",
+          "status": "Active",
+          "team": "ATL"
+        },
+        {
+          "active": true,
+          "fantasy_positions": [
             "WR"
           ],
           "injury_status": null,
@@ -1354,11 +1354,11 @@
             "DEF"
           ],
           "injury_status": null,
-          "name": "New York Giants",
-          "player_id": "NYG",
+          "name": "Carolina Panthers",
+          "player_id": "CAR",
           "position": "DEF",
           "status": null,
-          "team": "NYG"
+          "team": "CAR"
         }
       ],
       "bench": [
@@ -1389,18 +1389,6 @@
         {
           "active": true,
           "fantasy_positions": [
-            "WR"
-          ],
-          "injury_status": "Questionable",
-          "name": "Jalen Coker",
-          "player_id": "11646",
-          "position": "WR",
-          "status": "Active",
-          "team": "CAR"
-        },
-        {
-          "active": true,
-          "fantasy_positions": [
             "K"
           ],
           "injury_status": null,
@@ -1409,6 +1397,18 @@
           "position": "K",
           "status": "Active",
           "team": "KC"
+        },
+        {
+          "active": true,
+          "fantasy_positions": [
+            "WR"
+          ],
+          "injury_status": "Out",
+          "name": "Mike Evans",
+          "player_id": "2216",
+          "position": "WR",
+          "status": "Active",
+          "team": "SF"
         },
         {
           "active": true,
@@ -1505,25 +1505,25 @@
             "RB"
           ],
           "injury_status": null,
-          "name": "Ameer Abdullah",
-          "player_id": "2359",
+          "name": "Brian Robinson Jr.",
+          "player_id": "8154",
           "position": "RB",
           "starter_slot": "RB",
           "status": "Active",
-          "team": "JAX"
+          "team": "ATL"
         },
         {
           "active": true,
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Out",
-          "name": "Mike Evans",
-          "player_id": "2216",
+          "injury_status": "Questionable",
+          "name": "Jalen Coker",
+          "player_id": "11646",
           "position": "WR",
           "starter_slot": "WR",
           "status": "Active",
-          "team": "SF"
+          "team": "CAR"
         },
         {
           "active": true,
@@ -1596,12 +1596,12 @@
             "DEF"
           ],
           "injury_status": null,
-          "name": "New York Giants",
-          "player_id": "NYG",
+          "name": "Carolina Panthers",
+          "player_id": "CAR",
           "position": "DEF",
           "starter_slot": "DEF",
           "status": null,
-          "team": "NYG"
+          "team": "CAR"
         }
       ],
       "taxi": [
@@ -1659,7 +1659,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Out",
+          "injury_status": "IR",
           "name": "Camden Brown",
           "player_id": "13726",
           "position": "WR",
@@ -1783,7 +1783,7 @@
           "fantasy_positions": [
             "K"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Chris Boswell",
           "player_id": "1945",
           "position": "K",
@@ -1941,7 +1941,7 @@
           "fantasy_positions": [
             "K"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Chris Boswell",
           "player_id": "1945",
           "position": "K",
@@ -2831,6 +2831,18 @@
         {
           "active": true,
           "fantasy_positions": [
+            "TE"
+          ],
+          "injury_status": null,
+          "name": "Gunnar Helm",
+          "player_id": "12502",
+          "position": "TE",
+          "status": "Active",
+          "team": "TEN"
+        },
+        {
+          "active": true,
+          "fantasy_positions": [
             "WR"
           ],
           "injury_status": null,
@@ -2939,30 +2951,6 @@
         {
           "active": true,
           "fantasy_positions": [
-            "TE"
-          ],
-          "injury_status": "Questionable",
-          "name": "Pat Freiermuth",
-          "player_id": "7600",
-          "position": "TE",
-          "status": "Active",
-          "team": "PIT"
-        },
-        {
-          "active": true,
-          "fantasy_positions": [
-            "WR"
-          ],
-          "injury_status": null,
-          "name": "Romeo Doubs",
-          "player_id": "8121",
-          "position": "WR",
-          "status": "Active",
-          "team": "NE"
-        },
-        {
-          "active": true,
-          "fantasy_positions": [
             "RB"
           ],
           "injury_status": null,
@@ -2977,7 +2965,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "name": "Chase Brown",
           "player_id": "9224",
           "position": "RB",
@@ -3037,6 +3025,18 @@
         {
           "active": true,
           "fantasy_positions": [
+            "RB"
+          ],
+          "injury_status": null,
+          "name": "Jeremiyah Love",
+          "player_id": "13287",
+          "position": "RB",
+          "status": "Active",
+          "team": "ARI"
+        },
+        {
+          "active": true,
+          "fantasy_positions": [
             "TE"
           ],
           "injury_status": null,
@@ -3049,21 +3049,9 @@
         {
           "active": true,
           "fantasy_positions": [
-            "WR"
-          ],
-          "injury_status": null,
-          "name": "Romeo Doubs",
-          "player_id": "8121",
-          "position": "WR",
-          "status": "Active",
-          "team": "NE"
-        },
-        {
-          "active": true,
-          "fantasy_positions": [
             "RB"
           ],
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "name": "Chase Brown",
           "player_id": "9224",
           "position": "RB",
@@ -3103,18 +3091,6 @@
         "username": null
       },
       "reserve": [
-        {
-          "active": true,
-          "fantasy_positions": [
-            "RB"
-          ],
-          "injury_status": null,
-          "name": "Jeremiyah Love",
-          "player_id": "13287",
-          "position": "RB",
-          "status": "Active",
-          "team": "ARI"
-        },
         {
           "active": true,
           "fantasy_positions": [
@@ -3215,13 +3191,13 @@
           "fantasy_positions": [
             "TE"
           ],
-          "injury_status": "Questionable",
-          "name": "Pat Freiermuth",
-          "player_id": "7600",
+          "injury_status": null,
+          "name": "Gunnar Helm",
+          "player_id": "12502",
           "position": "TE",
           "starter_slot": "TE",
           "status": "Active",
-          "team": "PIT"
+          "team": "TEN"
         },
         {
           "active": true,
@@ -3418,7 +3394,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": null,
+          "injury_status": "Out",
           "name": "Robert Henry Jr.",
           "player_id": "13418",
           "position": "RB",
@@ -3867,7 +3843,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": null,
+          "injury_status": "Out",
           "name": "Robert Henry Jr.",
           "player_id": "13418",
           "position": "RB",
@@ -4087,7 +4063,7 @@
           "fantasy_positions": [
             "QB"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Anthony Richardson Sr.",
           "player_id": "9229",
           "position": "QB",
@@ -4351,7 +4327,7 @@
           "fantasy_positions": [
             "QB"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Anthony Richardson Sr.",
           "player_id": "9229",
           "position": "QB",
