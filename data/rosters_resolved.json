@@ -707,7 +707,7 @@
           "fantasy_positions": [
             "TE"
           ],
-          "injury_status": "Doubtful",
+          "injury_status": "Out",
           "name": "Darren Waller",
           "player_id": "2505",
           "position": "TE",
@@ -841,7 +841,7 @@
           "fantasy_positions": [
             "TE"
           ],
-          "injury_status": "Doubtful",
+          "injury_status": "Out",
           "name": "Darren Waller",
           "player_id": "2505",
           "position": "TE",
@@ -1112,7 +1112,7 @@
           "fantasy_positions": [
             "QB"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Tommy DeVito",
           "player_id": "11292",
           "position": "QB",
@@ -1160,7 +1160,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Jalen Coker",
           "player_id": "11646",
           "position": "WR",
@@ -1209,7 +1209,7 @@
             "DB",
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "name": "Travis Hunter",
           "player_id": "12530",
           "position": "DB",
@@ -1237,7 +1237,7 @@
           "name": "Camden Brown",
           "player_id": "13726",
           "position": "WR",
-          "status": "Active",
+          "status": "Inactive",
           "team": "DAL"
         },
         {
@@ -1379,7 +1379,7 @@
           "fantasy_positions": [
             "QB"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Tommy DeVito",
           "player_id": "11292",
           "position": "QB",
@@ -1517,7 +1517,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Jalen Coker",
           "player_id": "11646",
           "position": "WR",
@@ -1647,7 +1647,7 @@
             "DB",
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "name": "Travis Hunter",
           "player_id": "12530",
           "position": "DB",
@@ -1663,7 +1663,7 @@
           "name": "Camden Brown",
           "player_id": "13726",
           "position": "WR",
-          "status": "Active",
+          "status": "Inactive",
           "team": "DAL"
         }
       ]
@@ -1747,7 +1747,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": null,
+          "injury_status": "Out",
           "name": "Mike Washington Jr.",
           "player_id": "13305",
           "position": "RB",
@@ -2196,7 +2196,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": null,
+          "injury_status": "Out",
           "name": "Mike Washington Jr.",
           "player_id": "13305",
           "position": "RB",
@@ -2905,7 +2905,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Denzel Boston",
           "player_id": "13346",
           "position": "WR",
@@ -3306,7 +3306,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Denzel Boston",
           "player_id": "13346",
           "position": "WR",
@@ -4003,7 +4003,7 @@
           "fantasy_positions": [
             "QB"
           ],
-          "injury_status": null,
+          "injury_status": "Out",
           "name": "Geno Smith",
           "player_id": "1373",
           "position": "QB",
@@ -4015,7 +4015,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Rhamondre Stevenson",
           "player_id": "7611",
           "position": "RB",
@@ -4137,7 +4137,7 @@
           "fantasy_positions": [
             "QB"
           ],
-          "injury_status": null,
+          "injury_status": "Out",
           "name": "Geno Smith",
           "player_id": "1373",
           "position": "QB",
@@ -4249,7 +4249,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Rhamondre Stevenson",
           "player_id": "7611",
           "position": "RB",
@@ -4908,7 +4908,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Brian Thomas Jr.",
           "player_id": "11631",
           "position": "WR",
@@ -5040,7 +5040,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "CeeDee Lamb",
           "player_id": "6786",
           "position": "WR",
@@ -5327,7 +5327,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "CeeDee Lamb",
           "player_id": "6786",
           "position": "WR",
@@ -5381,7 +5381,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Brian Thomas Jr.",
           "player_id": "11631",
           "position": "WR",
@@ -5625,7 +5625,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Garrett Wilson",
           "player_id": "8146",
           "position": "WR",
@@ -5723,7 +5723,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Garrett Wilson",
           "player_id": "8146",
           "position": "WR",
