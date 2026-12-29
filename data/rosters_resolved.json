@@ -5136,14 +5136,14 @@
         {
           "active": true,
           "fantasy_positions": [
-            "RB"
+            "WR"
           ],
-          "injury_status": null,
-          "name": "Ollie Gordon II",
-          "player_id": "12495",
-          "position": "RB",
+          "injury_status": "Questionable",
+          "name": "Brian Thomas Jr.",
+          "player_id": "11631",
+          "position": "WR",
           "status": "Active",
-          "team": "MIA"
+          "team": "JAX"
         },
         {
           "active": true,
@@ -5187,11 +5187,11 @@
             "DEF"
           ],
           "injury_status": null,
-          "name": "San Francisco 49ers",
-          "player_id": "SF",
+          "name": "Pittsburgh Steelers",
+          "player_id": "PIT",
           "position": "DEF",
           "status": null,
-          "team": "SF"
+          "team": "PIT"
         }
       ],
       "co_owners": [],
@@ -5367,27 +5367,15 @@
             "DEF"
           ],
           "injury_status": null,
-          "name": "Pittsburgh Steelers",
-          "player_id": "PIT",
+          "name": "San Francisco 49ers",
+          "player_id": "SF",
           "position": "DEF",
           "starter_slot": "DEF",
           "status": null,
-          "team": "PIT"
+          "team": "SF"
         }
       ],
       "taxi": [
-        {
-          "active": true,
-          "fantasy_positions": [
-            "WR"
-          ],
-          "injury_status": "Questionable",
-          "name": "Brian Thomas Jr.",
-          "player_id": "11631",
-          "position": "WR",
-          "status": "Active",
-          "team": "JAX"
-        },
         {
           "active": true,
           "fantasy_positions": [
@@ -5399,6 +5387,18 @@
           "position": "RB",
           "status": "Active",
           "team": "HOU"
+        },
+        {
+          "active": true,
+          "fantasy_positions": [
+            "RB"
+          ],
+          "injury_status": null,
+          "name": "Ollie Gordon II",
+          "player_id": "12495",
+          "position": "RB",
+          "status": "Active",
+          "team": "MIA"
         },
         {
           "active": true,
