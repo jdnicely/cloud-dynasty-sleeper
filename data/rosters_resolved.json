@@ -290,6 +290,18 @@
         {
           "active": true,
           "fantasy_positions": [
+            "RB"
+          ],
+          "injury_status": "Out",
+          "name": "Kaleb Johnson",
+          "player_id": "12504",
+          "position": "RB",
+          "status": "Active",
+          "team": "GB"
+        },
+        {
+          "active": true,
+          "fantasy_positions": [
             "WR"
           ],
           "injury_status": null,
@@ -298,18 +310,6 @@
           "position": "WR",
           "status": "Active",
           "team": "NYJ"
-        },
-        {
-          "active": true,
-          "fantasy_positions": [
-            "WR"
-          ],
-          "injury_status": "Out",
-          "name": "Carnell Tate",
-          "player_id": "13279",
-          "position": "WR",
-          "status": "Active",
-          "team": "TEN"
         },
         {
           "active": true,
@@ -417,12 +417,12 @@
             "RB"
           ],
           "injury_status": null,
-          "name": "Travis Etienne Jr.",
-          "player_id": "7543",
+          "name": "Sean Tucker",
+          "player_id": "9506",
           "position": "RB",
           "starter_slot": "RB",
           "status": "Active",
-          "team": "NO"
+          "team": "TB"
         },
         {
           "active": true,
@@ -482,12 +482,12 @@
             "RB"
           ],
           "injury_status": null,
-          "name": "Sean Tucker",
-          "player_id": "9506",
+          "name": "Travis Etienne Jr.",
+          "player_id": "7543",
           "position": "RB",
           "starter_slot": "FLEX",
           "status": "Active",
-          "team": "TB"
+          "team": "NO"
         },
         {
           "active": true,
@@ -545,18 +545,6 @@
         {
           "active": true,
           "fantasy_positions": [
-            "RB"
-          ],
-          "injury_status": "Out",
-          "name": "Kaleb Johnson",
-          "player_id": "12504",
-          "position": "RB",
-          "status": "Active",
-          "team": "GB"
-        },
-        {
-          "active": true,
-          "fantasy_positions": [
             "WR"
           ],
           "injury_status": "Out",
@@ -577,6 +565,18 @@
           "position": "QB",
           "status": "Active",
           "team": "LV"
+        },
+        {
+          "active": true,
+          "fantasy_positions": [
+            "WR"
+          ],
+          "injury_status": "Out",
+          "name": "Carnell Tate",
+          "player_id": "13279",
+          "position": "WR",
+          "status": "Active",
+          "team": "TEN"
         },
         {
           "active": true,
@@ -743,7 +743,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Samaje Perine",
           "player_id": "4147",
           "position": "RB",
@@ -1019,7 +1019,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Samaje Perine",
           "player_id": "4147",
           "position": "RB",
@@ -1317,7 +1317,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Amon-Ra St. Brown",
           "player_id": "7547",
           "position": "WR",
@@ -1530,7 +1530,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Amon-Ra St. Brown",
           "player_id": "7547",
           "position": "WR",
@@ -1867,7 +1867,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Jahmyr Gibbs",
           "player_id": "9221",
           "position": "RB",
@@ -2041,7 +2041,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Jahmyr Gibbs",
           "player_id": "9221",
           "position": "RB",
@@ -2356,7 +2356,7 @@
           "fantasy_positions": [
             "K"
           ],
-          "injury_status": null,
+          "injury_status": "Out",
           "name": "Dominic Zvada",
           "player_id": "13833",
           "position": "K",
@@ -2693,7 +2693,7 @@
           "fantasy_positions": [
             "K"
           ],
-          "injury_status": null,
+          "injury_status": "Out",
           "name": "Dominic Zvada",
           "player_id": "13833",
           "position": "K",
@@ -4051,11 +4051,11 @@
           "fantasy_positions": [
             "QB"
           ],
-          "injury_status": null,
+          "injury_status": "Out",
           "name": "Malik Willis",
           "player_id": "8161",
           "position": "QB",
-          "status": "Active",
+          "status": "Inactive",
           "team": "MIA"
         },
         {
@@ -4236,12 +4236,12 @@
           "fantasy_positions": [
             "QB"
           ],
-          "injury_status": null,
+          "injury_status": "Out",
           "name": "Malik Willis",
           "player_id": "8161",
           "position": "QB",
           "starter_slot": "QB",
-          "status": "Active",
+          "status": "Inactive",
           "team": "MIA"
         },
         {
@@ -5505,7 +5505,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": null,
+          "injury_status": "Out",
           "name": "Isaac TeSlaa",
           "player_id": "12535",
           "position": "WR",
@@ -5925,7 +5925,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": null,
+          "injury_status": "Out",
           "name": "Isaac TeSlaa",
           "player_id": "12535",
           "position": "WR",
@@ -5965,7 +5965,7 @@
           "fantasy_positions": [
             "QB"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "J.J. McCarthy",
           "player_id": "11565",
           "position": "QB",
@@ -6438,7 +6438,7 @@
           "fantasy_positions": [
             "QB"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "J.J. McCarthy",
           "player_id": "11565",
           "position": "QB",
