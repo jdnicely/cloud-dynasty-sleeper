@@ -26,7 +26,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Xavier Worthy",
           "player_id": "11624",
           "position": "WR",
@@ -305,11 +305,11 @@
             "WR"
           ],
           "injury_status": null,
-          "name": "Omar Cooper Jr.",
-          "player_id": "13276",
+          "name": "Harrison Wallace III",
+          "player_id": "13670",
           "position": "WR",
           "status": "Active",
-          "team": "NYJ"
+          "team": "ARI"
         },
         {
           "active": true,
@@ -317,11 +317,11 @@
             "WR"
           ],
           "injury_status": null,
-          "name": "DK Metcalf",
-          "player_id": "5846",
+          "name": "Nico Collins",
+          "player_id": "7569",
           "position": "WR",
           "status": "Active",
-          "team": "PIT"
+          "team": "HOU"
         },
         {
           "active": true,
@@ -329,11 +329,11 @@
             "TE"
           ],
           "injury_status": null,
-          "name": "Kyle Pitts Sr.",
-          "player_id": "7553",
+          "name": "Tommy Tremble",
+          "player_id": "7694",
           "position": "TE",
           "status": "Active",
-          "team": "ATL"
+          "team": "CAR"
         },
         {
           "active": true,
@@ -443,25 +443,25 @@
             "WR"
           ],
           "injury_status": null,
-          "name": "Nico Collins",
-          "player_id": "7569",
+          "name": "DK Metcalf",
+          "player_id": "5846",
           "position": "WR",
           "starter_slot": "WR",
           "status": "Active",
-          "team": "HOU"
+          "team": "PIT"
         },
         {
           "active": true,
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": null,
-          "name": "Harrison Wallace III",
-          "player_id": "13670",
+          "injury_status": "Out",
+          "name": "Carnell Tate",
+          "player_id": "13279",
           "position": "WR",
           "starter_slot": "WR",
           "status": "Active",
-          "team": "ARI"
+          "team": "TEN"
         },
         {
           "active": true,
@@ -469,12 +469,12 @@
             "TE"
           ],
           "injury_status": null,
-          "name": "Tommy Tremble",
-          "player_id": "7694",
+          "name": "Kyle Pitts Sr.",
+          "player_id": "7553",
           "position": "TE",
           "starter_slot": "TE",
           "status": "Active",
-          "team": "CAR"
+          "team": "ATL"
         },
         {
           "active": true,
@@ -535,7 +535,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Xavier Worthy",
           "player_id": "11624",
           "position": "WR",
@@ -571,12 +571,12 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Out",
-          "name": "Carnell Tate",
-          "player_id": "13279",
+          "injury_status": null,
+          "name": "Omar Cooper Jr.",
+          "player_id": "13276",
           "position": "WR",
           "status": "Active",
-          "team": "TEN"
+          "team": "NYJ"
         },
         {
           "active": true,
@@ -695,7 +695,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Stefon Diggs",
           "player_id": "2449",
           "position": "WR",
@@ -967,7 +967,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Stefon Diggs",
           "player_id": "2449",
           "position": "WR",
@@ -1100,7 +1100,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Chris Rodriguez Jr.",
           "player_id": "10219",
           "position": "RB",
@@ -1367,7 +1367,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Chris Rodriguez Jr.",
           "player_id": "10219",
           "position": "RB",
@@ -4051,7 +4051,7 @@
           "fantasy_positions": [
             "QB"
           ],
-          "injury_status": "Out",
+          "injury_status": "IR",
           "name": "Malik Willis",
           "player_id": "8161",
           "position": "QB",
@@ -4236,7 +4236,7 @@
           "fantasy_positions": [
             "QB"
           ],
-          "injury_status": "Out",
+          "injury_status": "IR",
           "name": "Malik Willis",
           "player_id": "8161",
           "position": "QB",
@@ -5965,7 +5965,7 @@
           "fantasy_positions": [
             "QB"
           ],
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "name": "J.J. McCarthy",
           "player_id": "11565",
           "position": "QB",
@@ -6438,7 +6438,7 @@
           "fantasy_positions": [
             "QB"
           ],
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "name": "J.J. McCarthy",
           "player_id": "11565",
           "position": "QB",
