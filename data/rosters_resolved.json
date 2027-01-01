@@ -26,7 +26,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "name": "Xavier Worthy",
           "player_id": "11624",
           "position": "WR",
@@ -305,23 +305,23 @@
             "WR"
           ],
           "injury_status": null,
-          "name": "Harrison Wallace III",
-          "player_id": "13670",
+          "name": "Omar Cooper Jr.",
+          "player_id": "13276",
           "position": "WR",
           "status": "Active",
-          "team": "ARI"
+          "team": "NYJ"
         },
         {
           "active": true,
           "fantasy_positions": [
             "TE"
           ],
-          "injury_status": null,
-          "name": "Juwan Johnson",
-          "player_id": "7002",
+          "injury_status": "Questionable",
+          "name": "Kyle Pitts Sr.",
+          "player_id": "7553",
           "position": "TE",
           "status": "Active",
-          "team": "NO"
+          "team": "ATL"
         },
         {
           "active": true,
@@ -346,18 +346,6 @@
           "position": "RB",
           "status": "Active",
           "team": "LAR"
-        },
-        {
-          "active": true,
-          "fantasy_positions": [
-            "DEF"
-          ],
-          "injury_status": null,
-          "name": "Las Vegas Raiders",
-          "player_id": "LV",
-          "position": "DEF",
-          "status": null,
-          "team": "LV"
         }
       ],
       "co_owners": [],
@@ -480,13 +468,13 @@
           "fantasy_positions": [
             "TE"
           ],
-          "injury_status": "Questionable",
-          "name": "Kyle Pitts Sr.",
-          "player_id": "7553",
+          "injury_status": null,
+          "name": "Juwan Johnson",
+          "player_id": "7002",
           "position": "TE",
           "starter_slot": "TE",
           "status": "Active",
-          "team": "ATL"
+          "team": "NO"
         },
         {
           "active": true,
@@ -507,12 +495,12 @@
             "QB"
           ],
           "injury_status": null,
-          "name": "Cam Ward",
-          "player_id": "12522",
+          "name": "Fernando Mendoza",
+          "player_id": "13269",
           "position": "QB",
           "starter_slot": "SUPER_FLEX",
           "status": "Active",
-          "team": "TEN"
+          "team": "LV"
         },
         {
           "active": true,
@@ -528,15 +516,17 @@
           "team": "HOU"
         },
         {
-          "active": null,
-          "fantasy_positions": null,
+          "active": true,
+          "fantasy_positions": [
+            "DEF"
+          ],
           "injury_status": null,
-          "name": "EMPTY",
-          "player_id": "0",
-          "position": null,
+          "name": "Las Vegas Raiders",
+          "player_id": "LV",
+          "position": "DEF",
           "starter_slot": "DEF",
           "status": null,
-          "team": null
+          "team": "LV"
         }
       ],
       "taxi": [
@@ -545,7 +535,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "name": "Xavier Worthy",
           "player_id": "11624",
           "position": "WR",
@@ -570,23 +560,11 @@
             "QB"
           ],
           "injury_status": null,
-          "name": "Fernando Mendoza",
-          "player_id": "13269",
+          "name": "Cam Ward",
+          "player_id": "12522",
           "position": "QB",
           "status": "Active",
-          "team": "LV"
-        },
-        {
-          "active": true,
-          "fantasy_positions": [
-            "WR"
-          ],
-          "injury_status": null,
-          "name": "Omar Cooper Jr.",
-          "player_id": "13276",
-          "position": "WR",
-          "status": "Active",
-          "team": "NYJ"
+          "team": "TEN"
         },
         {
           "active": true,
@@ -599,6 +577,18 @@
           "position": "RB",
           "status": "Active",
           "team": "KC"
+        },
+        {
+          "active": true,
+          "fantasy_positions": [
+            "WR"
+          ],
+          "injury_status": null,
+          "name": "Harrison Wallace III",
+          "player_id": "13670",
+          "position": "WR",
+          "status": "Active",
+          "team": "ARI"
         }
       ]
     },
@@ -1877,7 +1867,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Jahmyr Gibbs",
           "player_id": "9221",
           "position": "RB",
@@ -2051,7 +2041,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Jahmyr Gibbs",
           "player_id": "9221",
           "position": "RB",
@@ -2378,7 +2368,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": null,
+          "injury_status": "Doubtful",
           "name": "Christian McCaffrey",
           "player_id": "4034",
           "position": "RB",
@@ -2612,7 +2602,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": null,
+          "injury_status": "Doubtful",
           "name": "Christian McCaffrey",
           "player_id": "4034",
           "position": "RB",
@@ -2927,7 +2917,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Denzel Boston",
           "player_id": "13346",
           "position": "WR",
@@ -3316,7 +3306,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Denzel Boston",
           "player_id": "13346",
           "position": "WR",
@@ -3987,6 +3977,18 @@
         {
           "active": true,
           "fantasy_positions": [
+            "QB"
+          ],
+          "injury_status": null,
+          "name": "Cade Klubnik",
+          "player_id": "13303",
+          "position": "QB",
+          "status": "Active",
+          "team": "NYJ"
+        },
+        {
+          "active": true,
+          "fantasy_positions": [
             "RB"
           ],
           "injury_status": null,
@@ -4013,12 +4015,12 @@
           "fantasy_positions": [
             "QB"
           ],
-          "injury_status": "Questionable",
-          "name": "Geno Smith",
-          "player_id": "1373",
+          "injury_status": null,
+          "name": "Jameis Winston",
+          "player_id": "2306",
           "position": "QB",
           "status": "Active",
-          "team": "NYJ"
+          "team": "NYG"
         },
         {
           "active": true,
@@ -4055,18 +4057,6 @@
           "position": "WR",
           "status": "Active",
           "team": "DAL"
-        },
-        {
-          "active": true,
-          "fantasy_positions": [
-            "QB"
-          ],
-          "injury_status": "IR",
-          "name": "Malik Willis",
-          "player_id": "8161",
-          "position": "QB",
-          "status": "Inactive",
-          "team": "MIA"
         },
         {
           "active": true,
@@ -4145,14 +4135,14 @@
         {
           "active": true,
           "fantasy_positions": [
-            "QB"
+            "WR"
           ],
-          "injury_status": "Questionable",
-          "name": "Geno Smith",
-          "player_id": "1373",
-          "position": "QB",
+          "injury_status": null,
+          "name": "Ladd McConkey",
+          "player_id": "11635",
+          "position": "WR",
           "status": "Active",
-          "team": "NYJ"
+          "team": "LAC"
         },
         {
           "active": true,
@@ -4177,18 +4167,6 @@
           "position": "WR",
           "status": "Active",
           "team": "KC"
-        },
-        {
-          "active": true,
-          "fantasy_positions": [
-            "RB"
-          ],
-          "injury_status": "Questionable",
-          "name": "Zach Charbonnet",
-          "player_id": "9753",
-          "position": "RB",
-          "status": "Active",
-          "team": "SEA"
         }
       ],
       "co_owners": [],
@@ -4246,13 +4224,13 @@
           "fantasy_positions": [
             "QB"
           ],
-          "injury_status": "IR",
-          "name": "Malik Willis",
-          "player_id": "8161",
+          "injury_status": null,
+          "name": "Anthony Richardson Sr.",
+          "player_id": "9229",
           "position": "QB",
           "starter_slot": "QB",
-          "status": "Inactive",
-          "team": "MIA"
+          "status": "Active",
+          "team": "IND"
         },
         {
           "active": true,
@@ -4322,15 +4300,15 @@
         {
           "active": true,
           "fantasy_positions": [
-            "WR"
+            "RB"
           ],
-          "injury_status": null,
-          "name": "Ladd McConkey",
-          "player_id": "11635",
-          "position": "WR",
+          "injury_status": "Questionable",
+          "name": "Zach Charbonnet",
+          "player_id": "9753",
+          "position": "RB",
           "starter_slot": "FLEX",
           "status": "Active",
-          "team": "LAC"
+          "team": "SEA"
         },
         {
           "active": true,
@@ -4338,12 +4316,12 @@
             "QB"
           ],
           "injury_status": null,
-          "name": "Anthony Richardson Sr.",
-          "player_id": "9229",
+          "name": "Jameis Winston",
+          "player_id": "2306",
           "position": "QB",
           "starter_slot": "SUPER_FLEX",
           "status": "Active",
-          "team": "IND"
+          "team": "NYG"
         },
         {
           "active": true,
@@ -4396,6 +4374,18 @@
           "position": "WR",
           "status": "Active",
           "team": "NO"
+        },
+        {
+          "active": true,
+          "fantasy_positions": [
+            "QB"
+          ],
+          "injury_status": null,
+          "name": "Cade Klubnik",
+          "player_id": "13303",
+          "position": "QB",
+          "status": "Active",
+          "team": "NYJ"
         },
         {
           "active": true,
@@ -4894,7 +4884,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Emanuel Wilson",
           "player_id": "11435",
           "position": "RB",
@@ -4930,7 +4920,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Woody Marks",
           "player_id": "12474",
           "position": "RB",
@@ -4942,7 +4932,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Ollie Gordon II",
           "player_id": "12495",
           "position": "RB",
@@ -5148,7 +5138,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Emanuel Wilson",
           "player_id": "11435",
           "position": "RB",
@@ -5391,7 +5381,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Woody Marks",
           "player_id": "12474",
           "position": "RB",
@@ -5403,7 +5393,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Ollie Gordon II",
           "player_id": "12495",
           "position": "RB",
@@ -5587,7 +5577,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Josh Jacobs",
           "player_id": "5850",
           "position": "RB",
@@ -5869,7 +5859,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": null,
+          "injury_status": "Questionable",
           "name": "Josh Jacobs",
           "player_id": "5850",
           "position": "RB",
