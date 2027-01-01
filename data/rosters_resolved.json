@@ -314,6 +314,18 @@
         {
           "active": true,
           "fantasy_positions": [
+            "WR"
+          ],
+          "injury_status": null,
+          "name": "DK Metcalf",
+          "player_id": "5846",
+          "position": "WR",
+          "status": "Active",
+          "team": "PIT"
+        },
+        {
+          "active": true,
+          "fantasy_positions": [
             "TE"
           ],
           "injury_status": "Questionable",
@@ -322,18 +334,6 @@
           "position": "TE",
           "status": "Active",
           "team": "ATL"
-        },
-        {
-          "active": true,
-          "fantasy_positions": [
-            "WR"
-          ],
-          "injury_status": null,
-          "name": "Nico Collins",
-          "player_id": "7569",
-          "position": "WR",
-          "status": "Active",
-          "team": "HOU"
         },
         {
           "active": true,
@@ -443,12 +443,12 @@
             "WR"
           ],
           "injury_status": null,
-          "name": "DK Metcalf",
-          "player_id": "5846",
+          "name": "Nico Collins",
+          "player_id": "7569",
           "position": "WR",
           "starter_slot": "WR",
           "status": "Active",
-          "team": "PIT"
+          "team": "HOU"
         },
         {
           "active": true,
@@ -3574,18 +3574,6 @@
         {
           "active": true,
           "fantasy_positions": [
-            "QB"
-          ],
-          "injury_status": null,
-          "name": "Jalon Daniels",
-          "player_id": "13425",
-          "position": "QB",
-          "status": "Active",
-          "team": "TB"
-        },
-        {
-          "active": true,
-          "fantasy_positions": [
             "RB"
           ],
           "injury_status": null,
@@ -3630,6 +3618,18 @@
           "position": "WR",
           "status": "Active",
           "team": "DEN"
+        },
+        {
+          "active": true,
+          "fantasy_positions": [
+            "WR"
+          ],
+          "injury_status": null,
+          "name": "Quentin Johnston",
+          "player_id": "9754",
+          "position": "WR",
+          "status": "Active",
+          "team": "LAC"
         }
       ],
       "co_owners": [],
@@ -3754,12 +3754,12 @@
             "WR"
           ],
           "injury_status": null,
-          "name": "Quentin Johnston",
-          "player_id": "9754",
+          "name": "Caleb Douglas",
+          "player_id": "13296",
           "position": "WR",
           "starter_slot": "FLEX",
           "status": "Active",
-          "team": "LAC"
+          "team": "MIA"
         },
         {
           "active": true,
@@ -3829,18 +3829,6 @@
         {
           "active": true,
           "fantasy_positions": [
-            "WR"
-          ],
-          "injury_status": null,
-          "name": "Caleb Douglas",
-          "player_id": "13296",
-          "position": "WR",
-          "status": "Active",
-          "team": "MIA"
-        },
-        {
-          "active": true,
-          "fantasy_positions": [
             "RB"
           ],
           "injury_status": null,
@@ -3861,6 +3849,18 @@
           "position": "TE",
           "status": "Active",
           "team": "NE"
+        },
+        {
+          "active": true,
+          "fantasy_positions": [
+            "QB"
+          ],
+          "injury_status": null,
+          "name": "Jalon Daniels",
+          "player_id": "13425",
+          "position": "QB",
+          "status": "Active",
+          "team": "TB"
         }
       ]
     },
@@ -5136,6 +5136,18 @@
         {
           "active": true,
           "fantasy_positions": [
+            "TE"
+          ],
+          "injury_status": "Questionable",
+          "name": "Dalton Kincaid",
+          "player_id": "10236",
+          "position": "TE",
+          "status": "Active",
+          "team": "BUF"
+        },
+        {
+          "active": true,
+          "fantasy_positions": [
             "RB"
           ],
           "injury_status": null,
@@ -5144,6 +5156,18 @@
           "position": "RB",
           "status": "Active",
           "team": "SEA"
+        },
+        {
+          "active": true,
+          "fantasy_positions": [
+            "TE"
+          ],
+          "injury_status": null,
+          "name": "Colston Loveland",
+          "player_id": "12517",
+          "position": "TE",
+          "status": "Active",
+          "team": "CHI"
         },
         {
           "active": true,
@@ -5160,6 +5184,18 @@
         {
           "active": true,
           "fantasy_positions": [
+            "WR"
+          ],
+          "injury_status": "Questionable",
+          "name": "CeeDee Lamb",
+          "player_id": "6786",
+          "position": "WR",
+          "status": "Active",
+          "team": "DAL"
+        },
+        {
+          "active": true,
+          "fantasy_positions": [
             "RB"
           ],
           "injury_status": null,
@@ -5168,18 +5204,6 @@
           "position": "RB",
           "status": "Active",
           "team": "PHI"
-        },
-        {
-          "active": true,
-          "fantasy_positions": [
-            "WR"
-          ],
-          "injury_status": null,
-          "name": "Jordan Addison",
-          "player_id": "9756",
-          "position": "WR",
-          "status": "Active",
-          "team": "MIN"
         },
         {
           "active": true,
@@ -5310,30 +5334,28 @@
           "team": "CIN"
         },
         {
-          "active": true,
-          "fantasy_positions": [
-            "TE"
-          ],
-          "injury_status": "Questionable",
-          "name": "Dalton Kincaid",
-          "player_id": "10236",
-          "position": "TE",
+          "active": null,
+          "fantasy_positions": null,
+          "injury_status": null,
+          "name": "EMPTY",
+          "player_id": "0",
+          "position": null,
           "starter_slot": "TE",
-          "status": "Active",
-          "team": "BUF"
+          "status": null,
+          "team": null
         },
         {
           "active": true,
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
-          "name": "CeeDee Lamb",
-          "player_id": "6786",
+          "injury_status": null,
+          "name": "Jordan Addison",
+          "player_id": "9756",
           "position": "WR",
           "starter_slot": "FLEX",
           "status": "Active",
-          "team": "DAL"
+          "team": "MIN"
         },
         {
           "active": true,
@@ -5399,18 +5421,6 @@
           "position": "RB",
           "status": "Active",
           "team": "MIA"
-        },
-        {
-          "active": true,
-          "fantasy_positions": [
-            "TE"
-          ],
-          "injury_status": null,
-          "name": "Colston Loveland",
-          "player_id": "12517",
-          "position": "TE",
-          "status": "Active",
-          "team": "CHI"
         },
         {
           "active": true,
