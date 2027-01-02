@@ -98,7 +98,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "name": "Carnell Tate",
           "player_id": "13279",
           "position": "WR",
@@ -206,7 +206,7 @@
           "fantasy_positions": [
             "TE"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Kyle Pitts Sr.",
           "player_id": "7553",
           "position": "TE",
@@ -328,7 +328,7 @@
           "fantasy_positions": [
             "TE"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Kyle Pitts Sr.",
           "player_id": "7553",
           "position": "TE",
@@ -455,13 +455,13 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
-          "name": "Carnell Tate",
-          "player_id": "13279",
+          "injury_status": null,
+          "name": "Harrison Wallace III",
+          "player_id": "13670",
           "position": "WR",
           "starter_slot": "WR",
           "status": "Active",
-          "team": "TEN"
+          "team": "ARI"
         },
         {
           "active": true,
@@ -569,6 +569,18 @@
         {
           "active": true,
           "fantasy_positions": [
+            "WR"
+          ],
+          "injury_status": "Out",
+          "name": "Carnell Tate",
+          "player_id": "13279",
+          "position": "WR",
+          "status": "Active",
+          "team": "TEN"
+        },
+        {
+          "active": true,
+          "fantasy_positions": [
             "RB"
           ],
           "injury_status": null,
@@ -577,18 +589,6 @@
           "position": "RB",
           "status": "Active",
           "team": "KC"
-        },
-        {
-          "active": true,
-          "fantasy_positions": [
-            "WR"
-          ],
-          "injury_status": null,
-          "name": "Harrison Wallace III",
-          "player_id": "13670",
-          "position": "WR",
-          "status": "Active",
-          "team": "ARI"
         }
       ]
     },
@@ -707,7 +707,7 @@
           "fantasy_positions": [
             "TE"
           ],
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "name": "Darren Waller",
           "player_id": "2505",
           "position": "TE",
@@ -841,7 +841,7 @@
           "fantasy_positions": [
             "TE"
           ],
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "name": "Darren Waller",
           "player_id": "2505",
           "position": "TE",
@@ -1245,7 +1245,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "name": "Mike Evans",
           "player_id": "2216",
           "position": "WR",
@@ -1305,7 +1305,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "name": "DeVonta Smith",
           "player_id": "7525",
           "position": "WR",
@@ -1403,7 +1403,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "name": "Mike Evans",
           "player_id": "2216",
           "position": "WR",
@@ -1556,7 +1556,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "name": "DeVonta Smith",
           "player_id": "7525",
           "position": "WR",
@@ -1747,7 +1747,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "name": "Mike Washington Jr.",
           "player_id": "13305",
           "position": "RB",
@@ -1783,7 +1783,7 @@
           "fantasy_positions": [
             "K"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Chris Boswell",
           "player_id": "1945",
           "position": "K",
@@ -1941,7 +1941,7 @@
           "fantasy_positions": [
             "K"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Chris Boswell",
           "player_id": "1945",
           "position": "K",
@@ -2196,7 +2196,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "name": "Mike Washington Jr.",
           "player_id": "13305",
           "position": "RB",
@@ -2368,7 +2368,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": "Doubtful",
+          "injury_status": "Out",
           "name": "Christian McCaffrey",
           "player_id": "4034",
           "position": "RB",
@@ -2602,7 +2602,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": "Doubtful",
+          "injury_status": "Out",
           "name": "Christian McCaffrey",
           "player_id": "4034",
           "position": "RB",
@@ -2917,7 +2917,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Denzel Boston",
           "player_id": "13346",
           "position": "WR",
@@ -3306,7 +3306,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Denzel Boston",
           "player_id": "13346",
           "position": "WR",
@@ -4039,7 +4039,7 @@
           "fantasy_positions": [
             "TE"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Trey McBride",
           "player_id": "8130",
           "position": "TE",
@@ -4099,7 +4099,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Zach Charbonnet",
           "player_id": "9753",
           "position": "RB",
@@ -4289,7 +4289,7 @@
           "fantasy_positions": [
             "TE"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Trey McBride",
           "player_id": "8130",
           "position": "TE",
@@ -4302,7 +4302,7 @@
           "fantasy_positions": [
             "RB"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Zach Charbonnet",
           "player_id": "9753",
           "position": "RB",
@@ -4504,7 +4504,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Drake London",
           "player_id": "8112",
           "position": "WR",
@@ -4764,7 +4764,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": null,
           "name": "Drake London",
           "player_id": "8112",
           "position": "WR",
@@ -5040,7 +5040,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": "Doubtful",
           "name": "CeeDee Lamb",
           "player_id": "6786",
           "position": "WR",
@@ -5186,7 +5186,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": "Doubtful",
           "name": "CeeDee Lamb",
           "player_id": "6786",
           "position": "WR",
@@ -5539,7 +5539,7 @@
           "fantasy_positions": [
             "TE"
           ],
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "name": "Sam Roush",
           "player_id": "13322",
           "position": "TE",
@@ -5599,7 +5599,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "name": "Deebo Samuel Sr.",
           "player_id": "5872",
           "position": "WR",
@@ -5709,7 +5709,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "name": "Deebo Samuel Sr.",
           "player_id": "5872",
           "position": "WR",
@@ -5856,7 +5856,7 @@
           "fantasy_positions": [
             "TE"
           ],
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "name": "Sam Roush",
           "player_id": "13322",
           "position": "TE",
@@ -5975,11 +5975,11 @@
           "fantasy_positions": [
             "QB"
           ],
-          "injury_status": "Out",
+          "injury_status": "IR",
           "name": "J.J. McCarthy",
           "player_id": "11565",
           "position": "QB",
-          "status": "Active",
+          "status": "Inactive",
           "team": "NYG"
         },
         {
@@ -6107,7 +6107,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "name": "DJ Moore",
           "player_id": "4983",
           "position": "WR",
@@ -6368,7 +6368,7 @@
           "fantasy_positions": [
             "WR"
           ],
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "name": "DJ Moore",
           "player_id": "4983",
           "position": "WR",
@@ -6448,11 +6448,11 @@
           "fantasy_positions": [
             "QB"
           ],
-          "injury_status": "Out",
+          "injury_status": "IR",
           "name": "J.J. McCarthy",
           "player_id": "11565",
           "position": "QB",
-          "status": "Active",
+          "status": "Inactive",
           "team": "NYG"
         },
         {
