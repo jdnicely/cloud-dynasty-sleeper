@@ -36,14 +36,14 @@
         {
           "active": true,
           "fantasy_positions": [
-            "RB"
+            "WR"
           ],
-          "injury_status": null,
-          "name": "Kaleb Johnson",
-          "player_id": "12504",
-          "position": "RB",
+          "injury_status": "Out",
+          "name": "Brian Thomas Jr.",
+          "player_id": "11631",
+          "position": "WR",
           "status": "Active",
-          "team": "GB"
+          "team": "JAX"
         },
         {
           "active": true,
@@ -290,14 +290,14 @@
         {
           "active": true,
           "fantasy_positions": [
-            "RB"
+            "WR"
           ],
-          "injury_status": null,
-          "name": "Kaleb Johnson",
-          "player_id": "12504",
-          "position": "RB",
+          "injury_status": "Out",
+          "name": "Brian Thomas Jr.",
+          "player_id": "11631",
+          "position": "WR",
           "status": "Active",
-          "team": "GB"
+          "team": "JAX"
         },
         {
           "active": true,
@@ -393,7 +393,7 @@
         "ppts_decimal": 24,
         "ties": 0,
         "total_moves": 0,
-        "waiver_budget_used": 193,
+        "waiver_budget_used": 200,
         "waiver_position": 12,
         "wins": 7
       },
@@ -5136,18 +5136,6 @@
         {
           "active": true,
           "fantasy_positions": [
-            "TE"
-          ],
-          "injury_status": "Questionable",
-          "name": "Dalton Kincaid",
-          "player_id": "10236",
-          "position": "TE",
-          "status": "Active",
-          "team": "BUF"
-        },
-        {
-          "active": true,
-          "fantasy_positions": [
             "RB"
           ],
           "injury_status": null,
@@ -5156,18 +5144,6 @@
           "position": "RB",
           "status": "Active",
           "team": "SEA"
-        },
-        {
-          "active": true,
-          "fantasy_positions": [
-            "TE"
-          ],
-          "injury_status": null,
-          "name": "Colston Loveland",
-          "player_id": "12517",
-          "position": "TE",
-          "status": "Active",
-          "team": "CHI"
         },
         {
           "active": true,
@@ -5334,15 +5310,17 @@
           "team": "CIN"
         },
         {
-          "active": null,
-          "fantasy_positions": null,
-          "injury_status": null,
-          "name": "EMPTY",
-          "player_id": "0",
-          "position": null,
+          "active": true,
+          "fantasy_positions": [
+            "TE"
+          ],
+          "injury_status": "Questionable",
+          "name": "Dalton Kincaid",
+          "player_id": "10236",
+          "position": "TE",
           "starter_slot": "TE",
-          "status": null,
-          "team": null
+          "status": "Active",
+          "team": "BUF"
         },
         {
           "active": true,
@@ -5421,6 +5399,18 @@
           "position": "RB",
           "status": "Active",
           "team": "MIA"
+        },
+        {
+          "active": true,
+          "fantasy_positions": [
+            "TE"
+          ],
+          "injury_status": null,
+          "name": "Colston Loveland",
+          "player_id": "12517",
+          "position": "TE",
+          "status": "Active",
+          "team": "CHI"
         },
         {
           "active": true,
